@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "n8cJsJuAYhg",
+   "title": "What Is a Token ID on an NFT?",
+   "date": "2026-11-28",
+   "published": "2026-11-28T18:06:12+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/n8cJsJuAYhg",
+   "thumb": "https://i.ytimg.com/vi/n8cJsJuAYhg/mqdefault.jpg"
+  },
+  {
    "id": "ZxaUK0G6qH0",
    "title": "Can you reach 320 in Bomb Maze without losing a heart?",
    "date": "2026-11-28",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/isvlY3IJnMM",
    "thumb": "https://i.ytimg.com/vi/isvlY3IJnMM/mqdefault.jpg"
-  },
-  {
-   "id": "SzefT0Tm6eY",
-   "title": "Black Friday: 20% Back on ANON NFT Mints for Holders (Ends Sat 23:59 UK)",
-   "date": "2026-11-27",
-   "published": "2026-11-27T14:03:26+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/SzefT0Tm6eY",
-   "thumb": "https://i.ytimg.com/vi/SzefT0Tm6eY/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-28T17:08:58Z"
+ "updated": "2026-11-28T18:08:01Z"
 }
