@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "ZxaUK0G6qH0",
+   "title": "Can you reach 320 in Bomb Maze without losing a heart?",
+   "date": "2026-11-28",
+   "published": "2026-11-28T17:08:11+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/ZxaUK0G6qH0",
+   "thumb": "https://i.ytimg.com/vi/ZxaUK0G6qH0/mqdefault.jpg"
+  },
+  {
    "id": "vOF3VdZtW2U",
    "title": "Which day had the biggest NFT liquidity boost this week?",
    "date": "2026-11-28",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/SzefT0Tm6eY",
    "thumb": "https://i.ytimg.com/vi/SzefT0Tm6eY/mqdefault.jpg"
-  },
-  {
-   "id": "cogBQJ-Inew",
-   "title": "Kung Fu Saga secret #5: Set Stones need same-grade gear",
-   "date": "2026-11-27",
-   "published": "2026-11-27T12:11:01+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/cogBQJ-Inew",
-   "thumb": "https://i.ytimg.com/vi/cogBQJ-Inew/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-28T14:28:12Z"
+ "updated": "2026-11-28T17:08:58Z"
 }
