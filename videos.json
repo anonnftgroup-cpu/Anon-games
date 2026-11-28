@@ -3,15 +3,6 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
-   "id": "owUD5nfX1os",
-   "title": "10 Free ANON Arcade Games to Play in Your Browser (No Download)",
-   "date": "2026-11-28",
-   "published": "2026-11-28T20:01:40+00:00",
-   "short": false,
-   "url": "https://www.youtube.com/watch?v=owUD5nfX1os",
-   "thumb": "https://i.ytimg.com/vi/owUD5nfX1os/mqdefault.jpg"
-  },
-  {
    "id": "knRxiTUfiaI",
    "title": "I tried a mid-run jump and went from 200 to 500, on 2 hearts",
    "date": "2026-11-28",
@@ -73,7 +64,16 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/rf-RoCwOT7E",
    "thumb": "https://i.ytimg.com/vi/rf-RoCwOT7E/mqdefault.jpg"
+  },
+  {
+   "id": "CJZlzXeZRFA",
+   "title": "Can you reach 600 on your last heart?",
+   "date": "2026-11-27",
+   "published": "2026-11-27T17:11:34+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/CJZlzXeZRFA",
+   "thumb": "https://i.ytimg.com/vi/CJZlzXeZRFA/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-28T20:12:55Z"
+ "updated": "2026-11-28T20:18:10Z"
 }
