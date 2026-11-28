@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "vOF3VdZtW2U",
+   "title": "Which day had the biggest NFT liquidity boost this week?",
+   "date": "2026-11-28",
+   "published": "2026-11-28T14:26:00+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/vOF3VdZtW2U",
+   "thumb": "https://i.ytimg.com/vi/vOF3VdZtW2U/mqdefault.jpg"
+  },
+  {
    "id": "7gedHuYELag",
    "title": "Kung Fu Saga secret #6: top points in the Guild Bonfire Quiz",
    "date": "2026-11-28",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/cogBQJ-Inew",
    "thumb": "https://i.ytimg.com/vi/cogBQJ-Inew/mqdefault.jpg"
-  },
-  {
-   "id": "MvJFW8NMr68",
-   "title": "I tried a shrine fill and it reset the timer to 40, at 410",
-   "date": "2026-11-26",
-   "published": "2026-11-26T20:09:12+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/MvJFW8NMr68",
-   "thumb": "https://i.ytimg.com/vi/MvJFW8NMr68/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-28T12:16:14Z"
+ "updated": "2026-11-28T14:28:12Z"
 }
