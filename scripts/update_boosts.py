@@ -63,7 +63,7 @@ def entries(xml):
     return out
 
 def parse_day(title, desc):
-    for text in (title, desc[:400]):
+    for text in (title, desc[:700]):
         m = re.search(r'\bday\s*(\d{1,3})\b', text, re.I) or re.search(r'\b(\d{1,3})\s*days?\s+(?:of|in a row)', text, re.I)
         if m and 1 <= int(m.group(1)) <= 365:
             return int(m.group(1))
