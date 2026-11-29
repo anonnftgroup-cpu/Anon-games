@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "Z-2RtfzubAM",
+   "title": "Can You Learn About NFTs Without Buying One?",
+   "date": "2026-11-29",
+   "published": "2026-11-29T18:49:20+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/Z-2RtfzubAM",
+   "thumb": "https://i.ytimg.com/vi/Z-2RtfzubAM/mqdefault.jpg"
+  },
+  {
    "id": "m_AvZ9Yj1cs",
    "title": "Free ANON Lantern Maze in your browser, no download | Dare: beat 3,020",
    "date": "2026-11-29",
@@ -64,16 +73,7 @@
    "short": false,
    "url": "https://www.youtube.com/watch?v=owUD5nfX1os",
    "thumb": "https://i.ytimg.com/vi/owUD5nfX1os/mqdefault.jpg"
-  },
-  {
-   "id": "knRxiTUfiaI",
-   "title": "I tried a mid-run jump and went from 200 to 500, on 2 hearts",
-   "date": "2026-11-28",
-   "published": "2026-11-28T19:23:38+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/knRxiTUfiaI",
-   "thumb": "https://i.ytimg.com/vi/knRxiTUfiaI/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-29T17:15:13Z"
+ "updated": "2026-11-29T18:51:41Z"
 }
