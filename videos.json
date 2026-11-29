@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "zgHrOrElJTw",
+   "title": "Can you beat 620 in ANON Crossing? Free browser game, no download",
+   "date": "2026-11-29",
+   "published": "2026-11-29T20:09:49+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/zgHrOrElJTw",
+   "thumb": "https://i.ytimg.com/vi/zgHrOrElJTw/mqdefault.jpg"
+  },
+  {
    "id": "Z-2RtfzubAM",
    "title": "Can You Learn About NFTs Without Buying One?",
    "date": "2026-11-29",
@@ -64,16 +73,7 @@
    "short": false,
    "url": "https://www.youtube.com/watch?v=QjyLL0WQmAg",
    "thumb": "https://i.ytimg.com/vi/QjyLL0WQmAg/mqdefault.jpg"
-  },
-  {
-   "id": "owUD5nfX1os",
-   "title": "10 Free ANON Arcade Games to Play in Your Browser (No Download)",
-   "date": "2026-11-28",
-   "published": "2026-11-28T20:01:40+00:00",
-   "short": false,
-   "url": "https://www.youtube.com/watch?v=owUD5nfX1os",
-   "thumb": "https://i.ytimg.com/vi/owUD5nfX1os/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-29T18:51:41Z"
+ "updated": "2026-11-29T20:11:27Z"
 }
