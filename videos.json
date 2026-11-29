@@ -3,6 +3,24 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "sYGlHAISVb4",
+   "title": "One boost a day, all week: 23-29 Nov 2026 (Days 106-112)",
+   "date": "2026-11-29",
+   "published": "2026-11-29T06:28:13+00:00",
+   "short": false,
+   "url": "https://www.youtube.com/watch?v=sYGlHAISVb4",
+   "thumb": "https://i.ytimg.com/vi/sYGlHAISVb4/mqdefault.jpg"
+  },
+  {
+   "id": "ubwUXcLWbY4",
+   "title": "Just before 6am Sunday. Did the boost go through?",
+   "date": "2026-11-29",
+   "published": "2026-11-29T06:25:50+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/ubwUXcLWbY4",
+   "thumb": "https://i.ytimg.com/vi/ubwUXcLWbY4/mqdefault.jpg"
+  },
+  {
    "id": "QjyLL0WQmAg",
    "title": "Kung Fu Saga Beginner Guide Part 5: Offline Grinding, Level 56 to 69 After 18 Hours (Free-to-Play)",
    "date": "2026-11-28",
@@ -55,25 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/vOF3VdZtW2U",
    "thumb": "https://i.ytimg.com/vi/vOF3VdZtW2U/mqdefault.jpg"
-  },
-  {
-   "id": "7gedHuYELag",
-   "title": "Kung Fu Saga secret #6: top points in the Guild Bonfire Quiz",
-   "date": "2026-11-28",
-   "published": "2026-11-28T12:15:15+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/7gedHuYELag",
-   "thumb": "https://i.ytimg.com/vi/7gedHuYELag/mqdefault.jpg"
-  },
-  {
-   "id": "DLcPfyzQdXY",
-   "title": "I tried Ball 1 and finished with a 710 bonus, at 4,000",
-   "date": "2026-11-27",
-   "published": "2026-11-27T20:07:47+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/DLcPfyzQdXY",
-   "thumb": "https://i.ytimg.com/vi/DLcPfyzQdXY/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-28T22:28:13Z"
+ "updated": "2026-11-29T06:30:37Z"
 }
