@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 161,
- "days": 93,
+ "count": 162,
+ "days": 94,
  "videos": [
+  {
+   "id": "z3a12N2pjyo",
+   "title": "Did it go through? Today's ANON liquidity boost",
+   "published": "2026-11-30T15:08:14+00:00",
+   "short": true,
+   "day": 113,
+   "boost_date": "2026-11-30",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "1 FUSD",
+   "amount_usd": null,
+   "amount_fusd": 1.0,
+   "url": "https://www.youtube.com/shorts/z3a12N2pjyo",
+   "thumb": "https://i.ytimg.com/vi/z3a12N2pjyo/mqdefault.jpg",
+   "summary": "Did it go through? Yes. We donated 1 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,407.88 to $7,408.96, at the time of writing. Day 113 of 365. Check it on-chain.\nFun fact: a male emperor penguin stays at his colony for about four months in a row, roughly 120 days, living off his body fat while he incubates the single egg alone for 62 to 67 days. We're on Day 113. Source\nWhat do you look for first, the toast or the liquidity number? Tell me below.\nNot financial advice.\nMint an Anon Ape on Liquid",
+   "description": "Did it go through? Yes. We donated 1 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,407.88 to $7,408.96, at the time of writing. Day 113 of 365. Check it on-chain.\n\nFun fact: a male emperor penguin stays at his colony for about four months in a row, roughly 120 days, living off his body fat while he incubates the single egg alone for 62 to 67 days. We're on Day 113. Source: https://www.nzbirdsonline.org.nz/species/emperor-penguin\n\nWhat do you look for first, the toast or the liquidity number? Tell me below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
+  },
   {
    "id": "sYGlHAISVb4",
    "title": "One boost a day, all week: 23-29 Nov 2026 (Days 106-112)",
@@ -2690,5 +2706,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-11-29T06:30:35Z"
+ "updated": "2026-11-30T15:09:56Z"
 }

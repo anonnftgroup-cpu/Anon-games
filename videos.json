@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "z3a12N2pjyo",
+   "title": "Did it go through? Today's ANON liquidity boost",
+   "date": "2026-11-30",
+   "published": "2026-11-30T15:08:14+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/z3a12N2pjyo",
+   "thumb": "https://i.ytimg.com/vi/z3a12N2pjyo/mqdefault.jpg"
+  },
+  {
    "id": "TP-4hWCwoqE",
    "title": "Do NFT Wallet Approvals Expire?",
    "date": "2026-11-30",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/m_AvZ9Yj1cs",
    "thumb": "https://i.ytimg.com/vi/m_AvZ9Yj1cs/mqdefault.jpg"
-  },
-  {
-   "id": "PDZRz3O2ywg",
-   "title": "Kung Fu Saga Beginner Guide 2026: Level 1 to 69 Free-to-Play (Full Guide, Parts 1-5)",
-   "date": "2026-11-29",
-   "published": "2026-11-29T14:28:56+00:00",
-   "short": false,
-   "url": "https://www.youtube.com/watch?v=PDZRz3O2ywg",
-   "thumb": "https://i.ytimg.com/vi/PDZRz3O2ywg/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-30T14:36:41Z"
+ "updated": "2026-11-30T15:09:56Z"
 }
