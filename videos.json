@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "5DXOYYBcyLU",
+   "title": "Kung Fu Saga Level Up Fast: EXP Potions Do Not Stack",
+   "date": "2026-11-30",
+   "published": "2026-11-30T12:14:37+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/5DXOYYBcyLU",
+   "thumb": "https://i.ytimg.com/vi/5DXOYYBcyLU/mqdefault.jpg"
+  },
+  {
    "id": "jmM7gMQa7iU",
    "title": "Kung Fu Saga Beginner Guide Part 6: Trial Field and EXP Potions, Level 70 to 73 (Free-to-Play)",
    "date": "2026-11-30",
@@ -64,16 +73,7 @@
    "short": false,
    "url": "https://www.youtube.com/watch?v=sYGlHAISVb4",
    "thumb": "https://i.ytimg.com/vi/sYGlHAISVb4/mqdefault.jpg"
-  },
-  {
-   "id": "ubwUXcLWbY4",
-   "title": "Just before 6am Sunday. Did the boost go through?",
-   "date": "2026-11-29",
-   "published": "2026-11-29T06:25:50+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/ubwUXcLWbY4",
-   "thumb": "https://i.ytimg.com/vi/ubwUXcLWbY4/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-30T00:45:33Z"
+ "updated": "2026-11-30T12:17:47Z"
 }
