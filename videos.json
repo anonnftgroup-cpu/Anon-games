@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "jmM7gMQa7iU",
+   "title": "Kung Fu Saga Beginner Guide Part 6: Trial Field and EXP Potions, Level 70 to 73 (Free-to-Play)",
+   "date": "2026-11-30",
+   "published": "2026-11-30T00:44:15+00:00",
+   "short": false,
+   "url": "https://www.youtube.com/watch?v=jmM7gMQa7iU",
+   "thumb": "https://i.ytimg.com/vi/jmM7gMQa7iU/mqdefault.jpg"
+  },
+  {
    "id": "zgHrOrElJTw",
    "title": "Can you beat 620 in ANON Crossing? Free browser game, no download",
    "date": "2026-11-29",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/ubwUXcLWbY4",
    "thumb": "https://i.ytimg.com/vi/ubwUXcLWbY4/mqdefault.jpg"
-  },
-  {
-   "id": "QjyLL0WQmAg",
-   "title": "Kung Fu Saga How to Level Up Fast: Offline Grinding, Level 56 to 69 (Beginner Guide Part 5)",
-   "date": "2026-11-28",
-   "published": "2026-11-28T22:25:48+00:00",
-   "short": false,
-   "url": "https://www.youtube.com/watch?v=QjyLL0WQmAg",
-   "thumb": "https://i.ytimg.com/vi/QjyLL0WQmAg/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-29T20:11:27Z"
+ "updated": "2026-11-30T00:45:33Z"
 }
