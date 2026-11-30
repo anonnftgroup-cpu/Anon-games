@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "TP-4hWCwoqE",
+   "title": "Do NFT Wallet Approvals Expire?",
+   "date": "2026-11-30",
+   "published": "2026-11-30T14:33:55+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/TP-4hWCwoqE",
+   "thumb": "https://i.ytimg.com/vi/TP-4hWCwoqE/mqdefault.jpg"
+  },
+  {
    "id": "uSpuggRrCXM",
    "title": "Kung Fu Saga Trial Field: 810.85K EXP, Level 71 to 73",
    "date": "2026-11-30",
@@ -64,16 +73,7 @@
    "short": false,
    "url": "https://www.youtube.com/watch?v=PDZRz3O2ywg",
    "thumb": "https://i.ytimg.com/vi/PDZRz3O2ywg/mqdefault.jpg"
-  },
-  {
-   "id": "388fNI9VqC8",
-   "title": "Kung Fu Saga Red Gear: merge Orange 2-star up to Red 3-star",
-   "date": "2026-11-29",
-   "published": "2026-11-29T12:10:40+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/388fNI9VqC8",
-   "thumb": "https://i.ytimg.com/vi/388fNI9VqC8/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-30T13:44:43Z"
+ "updated": "2026-11-30T14:36:41Z"
 }
