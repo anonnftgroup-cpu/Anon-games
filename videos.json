@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "uSpuggRrCXM",
+   "title": "Kung Fu Saga Trial Field: 810.85K EXP, Level 71 to 73",
+   "date": "2026-11-30",
+   "published": "2026-11-30T13:34:18+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/uSpuggRrCXM",
+   "thumb": "https://i.ytimg.com/vi/uSpuggRrCXM/mqdefault.jpg"
+  },
+  {
    "id": "5DXOYYBcyLU",
    "title": "Kung Fu Saga Level Up Fast: EXP Potions Do Not Stack",
    "date": "2026-11-30",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/388fNI9VqC8",
    "thumb": "https://i.ytimg.com/vi/388fNI9VqC8/mqdefault.jpg"
-  },
-  {
-   "id": "sYGlHAISVb4",
-   "title": "One boost a day, all week: 23-29 Nov 2026 (Days 106-112)",
-   "date": "2026-11-29",
-   "published": "2026-11-29T06:28:13+00:00",
-   "short": false,
-   "url": "https://www.youtube.com/watch?v=sYGlHAISVb4",
-   "thumb": "https://i.ytimg.com/vi/sYGlHAISVb4/mqdefault.jpg"
   }
  ],
- "updated": "2026-11-30T12:17:47Z"
+ "updated": "2026-11-30T13:44:43Z"
 }
