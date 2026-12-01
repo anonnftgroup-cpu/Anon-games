@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "2LCjYy5POHg",
+   "title": "How Can You Tell If an NFT Is a Rug Pull?",
+   "date": "2026-12-01",
+   "published": "2026-12-01T14:33:29+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/2LCjYy5POHg",
+   "thumb": "https://i.ytimg.com/vi/2LCjYy5POHg/mqdefault.jpg"
+  },
+  {
    "id": "UAcxqAZ5Qks",
    "title": "Kung Fu Saga Trial Field: Use an EXP Potion for 100%",
    "date": "2026-12-01",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/z3a12N2pjyo",
    "thumb": "https://i.ytimg.com/vi/z3a12N2pjyo/mqdefault.jpg"
-  },
-  {
-   "id": "TP-4hWCwoqE",
-   "title": "Do NFT Wallet Approvals Expire?",
-   "date": "2026-11-30",
-   "published": "2026-11-30T14:33:55+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/TP-4hWCwoqE",
-   "thumb": "https://i.ytimg.com/vi/TP-4hWCwoqE/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-01T13:42:51Z"
+ "updated": "2026-12-01T14:36:33Z"
 }
