@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "MjfySoQfDKk",
+   "title": "Free ANON Lantern Maze in your browser, no download | Dare: beat 1,700",
+   "date": "2026-12-02",
+   "published": "2026-12-02T20:09:12+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/MjfySoQfDKk",
+   "thumb": "https://i.ytimg.com/vi/MjfySoQfDKk/mqdefault.jpg"
+  },
+  {
    "id": "YqGllQmDTWQ",
    "title": "Free ANON Mahjong in your browser, no download | Dare: beat 18 of 36",
    "date": "2026-12-02",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/3F8-E2wb_Ds",
    "thumb": "https://i.ytimg.com/vi/3F8-E2wb_Ds/mqdefault.jpg"
-  },
-  {
-   "id": "2LCjYy5POHg",
-   "title": "How Can You Tell If an NFT Is a Rug Pull?",
-   "date": "2026-12-01",
-   "published": "2026-12-01T14:33:29+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/2LCjYy5POHg",
-   "thumb": "https://i.ytimg.com/vi/2LCjYy5POHg/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-02T17:13:25Z"
+ "updated": "2026-12-02T20:10:08Z"
 }
