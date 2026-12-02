@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "zgWTqpkIzdg",
+   "title": "Kung Fu Saga Inspire: 2,000 Silver for +10% Damage",
+   "date": "2026-12-02",
+   "published": "2026-12-02T13:41:02+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/zgWTqpkIzdg",
+   "thumb": "https://i.ytimg.com/vi/zgWTqpkIzdg/mqdefault.jpg"
+  },
+  {
    "id": "ch4WbuT4DO8",
    "title": "Kung Fu Saga Boss Guide: what X10 on a boss bar means",
    "date": "2026-12-02",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/VeqBUM-wlp0",
    "thumb": "https://i.ytimg.com/vi/VeqBUM-wlp0/mqdefault.jpg"
-  },
-  {
-   "id": "1I7U5JR4nkE",
-   "title": "ANON Mug and Arcade Sticker on Redbubble",
-   "date": "2026-12-01",
-   "published": "2026-12-01T11:12:27+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/1I7U5JR4nkE",
-   "thumb": "https://i.ytimg.com/vi/1I7U5JR4nkE/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-02T12:22:49Z"
+ "updated": "2026-12-02T13:43:13Z"
 }
