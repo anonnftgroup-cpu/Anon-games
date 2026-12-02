@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "YqGllQmDTWQ",
+   "title": "Free ANON Mahjong in your browser, no download | Dare: beat 18 of 36",
+   "date": "2026-12-02",
+   "published": "2026-12-02T17:12:10+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/YqGllQmDTWQ",
+   "thumb": "https://i.ytimg.com/vi/YqGllQmDTWQ/mqdefault.jpg"
+  },
+  {
    "id": "lmgaFg-xiyc",
    "title": "How Do You Check an NFT Project's Track Record?",
    "date": "2026-12-02",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/2LCjYy5POHg",
    "thumb": "https://i.ytimg.com/vi/2LCjYy5POHg/mqdefault.jpg"
-  },
-  {
-   "id": "UAcxqAZ5Qks",
-   "title": "Kung Fu Saga Trial Field: Use an EXP Potion for 100%",
-   "date": "2026-12-01",
-   "published": "2026-12-01T13:41:35+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/UAcxqAZ5Qks",
-   "thumb": "https://i.ytimg.com/vi/UAcxqAZ5Qks/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-02T14:40:51Z"
+ "updated": "2026-12-02T17:13:25Z"
 }
