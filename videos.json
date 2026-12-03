@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "dAOAXfYOUAE",
+   "title": "Can you beat 3,054 on wave 2 in ANON Bug Blaster? Free browser game",
+   "date": "2026-12-03",
+   "published": "2026-12-03T20:02:24+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/dAOAXfYOUAE",
+   "thumb": "https://i.ytimg.com/vi/dAOAXfYOUAE/mqdefault.jpg"
+  },
+  {
    "id": "iWgwm38ho3o",
    "title": "Free ANON Crossing in your browser, no download | Dare: beat 160",
    "date": "2026-12-03",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/MjfySoQfDKk",
    "thumb": "https://i.ytimg.com/vi/MjfySoQfDKk/mqdefault.jpg"
-  },
-  {
-   "id": "YqGllQmDTWQ",
-   "title": "Free ANON Mahjong in your browser, no download | Dare: beat 18 of 36",
-   "date": "2026-12-02",
-   "published": "2026-12-02T17:12:10+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/YqGllQmDTWQ",
-   "thumb": "https://i.ytimg.com/vi/YqGllQmDTWQ/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-03T17:05:08Z"
+ "updated": "2026-12-03T20:06:34Z"
 }
