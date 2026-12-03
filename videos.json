@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "gRLjHFZQ_GI",
+   "title": "Kung Fu Saga Free Gear: Teahouse Quest Gives +990 Power",
+   "date": "2026-12-03",
+   "published": "2026-12-03T12:14:28+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/gRLjHFZQ_GI",
+   "thumb": "https://i.ytimg.com/vi/gRLjHFZQ_GI/mqdefault.jpg"
+  },
+  {
    "id": "c_WjXfTVwQk",
    "title": "Rainy afternoon sorted? 100 designs to colour",
    "date": "2026-12-03",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/ch4WbuT4DO8",
    "thumb": "https://i.ytimg.com/vi/ch4WbuT4DO8/mqdefault.jpg"
-  },
-  {
-   "id": "HhKq2m64nRE",
-   "title": "What does donating liquidity to an NFT collection do?",
-   "date": "2026-12-02",
-   "published": "2026-12-02T08:23:29+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/HhKq2m64nRE",
-   "thumb": "https://i.ytimg.com/vi/HhKq2m64nRE/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-03T11:16:44Z"
+ "updated": "2026-12-03T12:16:59Z"
 }
