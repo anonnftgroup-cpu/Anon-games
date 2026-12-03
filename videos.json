@@ -3,6 +3,24 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "iWgwm38ho3o",
+   "title": "Free ANON Crossing in your browser, no download | Dare: beat 160",
+   "date": "2026-12-03",
+   "published": "2026-12-03T17:03:50+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/iWgwm38ho3o",
+   "thumb": "https://i.ytimg.com/vi/iWgwm38ho3o/mqdefault.jpg"
+  },
+  {
+   "id": "EEaqyCNAeec",
+   "title": "How Do You Check NFT Backing On-Chain?",
+   "date": "2026-12-03",
+   "published": "2026-12-03T14:31:39+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/EEaqyCNAeec",
+   "thumb": "https://i.ytimg.com/vi/EEaqyCNAeec/mqdefault.jpg"
+  },
+  {
    "id": "6qndGVqPWIo",
    "title": "Kung Fu Saga Trial Field: Level Up to 72 at +0%",
    "date": "2026-12-03",
@@ -55,25 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/YqGllQmDTWQ",
    "thumb": "https://i.ytimg.com/vi/YqGllQmDTWQ/mqdefault.jpg"
-  },
-  {
-   "id": "lmgaFg-xiyc",
-   "title": "How Do You Check an NFT Project's Track Record?",
-   "date": "2026-12-02",
-   "published": "2026-12-02T14:39:17+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/lmgaFg-xiyc",
-   "thumb": "https://i.ytimg.com/vi/lmgaFg-xiyc/mqdefault.jpg"
-  },
-  {
-   "id": "zgWTqpkIzdg",
-   "title": "Kung Fu Saga Inspire: 2,000 Silver for +10% Damage",
-   "date": "2026-12-02",
-   "published": "2026-12-02T13:41:02+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/zgWTqpkIzdg",
-   "thumb": "https://i.ytimg.com/vi/zgWTqpkIzdg/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-03T13:42:08Z"
+ "updated": "2026-12-03T17:05:08Z"
 }
