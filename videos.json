@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "6qndGVqPWIo",
+   "title": "Kung Fu Saga Trial Field: Level Up to 72 at +0%",
+   "date": "2026-12-03",
+   "published": "2026-12-03T13:40:32+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/6qndGVqPWIo",
+   "thumb": "https://i.ytimg.com/vi/6qndGVqPWIo/mqdefault.jpg"
+  },
+  {
    "id": "gRLjHFZQ_GI",
    "title": "Kung Fu Saga Free Gear: Teahouse Quest Gives +990 Power",
    "date": "2026-12-03",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/zgWTqpkIzdg",
    "thumb": "https://i.ytimg.com/vi/zgWTqpkIzdg/mqdefault.jpg"
-  },
-  {
-   "id": "ch4WbuT4DO8",
-   "title": "Kung Fu Saga Boss Guide: what X10 on a boss bar means",
-   "date": "2026-12-02",
-   "published": "2026-12-02T12:21:34+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/ch4WbuT4DO8",
-   "thumb": "https://i.ytimg.com/vi/ch4WbuT4DO8/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-03T12:16:59Z"
+ "updated": "2026-12-03T13:42:08Z"
 }
