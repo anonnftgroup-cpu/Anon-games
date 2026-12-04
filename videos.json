@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "SRXhIKQVCYI",
+   "title": "What Happens When You Redeem an NFT?",
+   "date": "2026-12-04",
+   "published": "2026-12-04T14:36:24+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/SRXhIKQVCYI",
+   "thumb": "https://i.ytimg.com/vi/SRXhIKQVCYI/mqdefault.jpg"
+  },
+  {
    "id": "YH2RYZqLAF0",
    "title": "Kung Fu Saga Trial Field: Chen Yuda Sends You In",
    "date": "2026-12-04",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/6qndGVqPWIo",
    "thumb": "https://i.ytimg.com/vi/6qndGVqPWIo/mqdefault.jpg"
-  },
-  {
-   "id": "gRLjHFZQ_GI",
-   "title": "Kung Fu Saga Free Gear: Teahouse Quest Gives +990 Power",
-   "date": "2026-12-03",
-   "published": "2026-12-03T12:14:28+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/gRLjHFZQ_GI",
-   "thumb": "https://i.ytimg.com/vi/gRLjHFZQ_GI/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-04T13:43:11Z"
+ "updated": "2026-12-04T14:37:56Z"
 }
