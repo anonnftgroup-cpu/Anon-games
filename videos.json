@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "PuffYFGOsPo",
+   "title": "Free ANON Light Trails in your browser, no download | Dare: beat 150 with 1 heart left",
+   "date": "2026-12-04",
+   "published": "2026-12-04T17:05:58+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/PuffYFGOsPo",
+   "thumb": "https://i.ytimg.com/vi/PuffYFGOsPo/mqdefault.jpg"
+  },
+  {
    "id": "SRXhIKQVCYI",
    "title": "What Happens When You Redeem an NFT?",
    "date": "2026-12-04",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/EEaqyCNAeec",
    "thumb": "https://i.ytimg.com/vi/EEaqyCNAeec/mqdefault.jpg"
-  },
-  {
-   "id": "6qndGVqPWIo",
-   "title": "Kung Fu Saga Trial Field: Level Up to 72 at +0%",
-   "date": "2026-12-03",
-   "published": "2026-12-03T13:40:32+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/6qndGVqPWIo",
-   "thumb": "https://i.ytimg.com/vi/6qndGVqPWIo/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-04T14:37:56Z"
+ "updated": "2026-12-04T17:06:55Z"
 }
