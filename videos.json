@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "03HwXNb6Afg",
+   "title": "What is NFT liquidity? A collection spotlight",
+   "date": "2026-12-04",
+   "published": "2026-12-04T07:05:26+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/03HwXNb6Afg",
+   "thumb": "https://i.ytimg.com/vi/03HwXNb6Afg/mqdefault.jpg"
+  },
+  {
    "id": "dAOAXfYOUAE",
    "title": "Can you beat 3,054 on wave 2 in ANON Bug Blaster? Free browser game",
    "date": "2026-12-03",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/RjElthCJnXw",
    "thumb": "https://i.ytimg.com/vi/RjElthCJnXw/mqdefault.jpg"
-  },
-  {
-   "id": "MjfySoQfDKk",
-   "title": "Free ANON Lantern Maze in your browser, no download | Dare: beat 1,700",
-   "date": "2026-12-02",
-   "published": "2026-12-02T20:09:12+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/MjfySoQfDKk",
-   "thumb": "https://i.ytimg.com/vi/MjfySoQfDKk/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-03T20:06:34Z"
+ "updated": "2026-12-04T07:07:03Z"
 }
