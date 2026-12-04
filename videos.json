@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "YH2RYZqLAF0",
+   "title": "Kung Fu Saga Trial Field: Chen Yuda Sends You In",
+   "date": "2026-12-04",
+   "published": "2026-12-04T13:41:36+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/YH2RYZqLAF0",
+   "thumb": "https://i.ytimg.com/vi/YH2RYZqLAF0/mqdefault.jpg"
+  },
+  {
    "id": "lDcA9x6O0As",
    "title": "Kung Fu Saga Event Schedule Guide: Martial Conclave Sat 21:00",
    "date": "2026-12-04",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/gRLjHFZQ_GI",
    "thumb": "https://i.ytimg.com/vi/gRLjHFZQ_GI/mqdefault.jpg"
-  },
-  {
-   "id": "c_WjXfTVwQk",
-   "title": "Rainy afternoon sorted? 100 designs to colour",
-   "date": "2026-12-03",
-   "published": "2026-12-03T11:15:53+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/c_WjXfTVwQk",
-   "thumb": "https://i.ytimg.com/vi/c_WjXfTVwQk/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-04T12:20:17Z"
+ "updated": "2026-12-04T13:43:11Z"
 }
