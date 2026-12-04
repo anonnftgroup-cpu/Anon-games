@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "x3AjZmliwQ8",
+   "title": "ANON Sky Defence: can you beat 2,350 on wave 3? Free browser game",
+   "date": "2026-12-04",
+   "published": "2026-12-04T20:09:27+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/x3AjZmliwQ8",
+   "thumb": "https://i.ytimg.com/vi/x3AjZmliwQ8/mqdefault.jpg"
+  },
+  {
    "id": "PuffYFGOsPo",
    "title": "Free ANON Light Trails in your browser, no download | Dare: beat 150 with 1 heart left",
    "date": "2026-12-04",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/iWgwm38ho3o",
    "thumb": "https://i.ytimg.com/vi/iWgwm38ho3o/mqdefault.jpg"
-  },
-  {
-   "id": "EEaqyCNAeec",
-   "title": "How Do You Check NFT Backing On-Chain?",
-   "date": "2026-12-03",
-   "published": "2026-12-03T14:31:39+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/EEaqyCNAeec",
-   "thumb": "https://i.ytimg.com/vi/EEaqyCNAeec/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-04T17:06:55Z"
+ "updated": "2026-12-04T20:11:35Z"
 }
