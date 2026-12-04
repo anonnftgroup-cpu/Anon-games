@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "lDcA9x6O0As",
+   "title": "Kung Fu Saga Event Schedule Guide: Martial Conclave Sat 21:00",
+   "date": "2026-12-04",
+   "published": "2026-12-04T12:18:32+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/lDcA9x6O0As",
+   "thumb": "https://i.ytimg.com/vi/lDcA9x6O0As/mqdefault.jpg"
+  },
+  {
    "id": "03HwXNb6Afg",
    "title": "What is NFT liquidity? A collection spotlight",
    "date": "2026-12-04",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/c_WjXfTVwQk",
    "thumb": "https://i.ytimg.com/vi/c_WjXfTVwQk/mqdefault.jpg"
-  },
-  {
-   "id": "RjElthCJnXw",
-   "title": "How do you donate NFT liquidity? (3 steps)",
-   "date": "2026-12-03",
-   "published": "2026-12-03T06:50:30+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/RjElthCJnXw",
-   "thumb": "https://i.ytimg.com/vi/RjElthCJnXw/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-04T07:07:03Z"
+ "updated": "2026-12-04T12:20:17Z"
 }
