@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 166,
- "days": 98,
+ "count": 167,
+ "days": 99,
  "videos": [
+  {
+   "id": "15ysXSsfVf0",
+   "title": "Which 2 days had the biggest NFT liquidity boost this week?",
+   "published": "2026-12-05T09:30:00+00:00",
+   "short": true,
+   "day": 118,
+   "boost_date": "2026-12-05",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "1 FUSD",
+   "amount_usd": null,
+   "amount_fusd": 1.0,
+   "url": "https://www.youtube.com/shorts/15ysXSsfVf0",
+   "thumb": "https://i.ytimg.com/vi/15ysXSsfVf0/mqdefault.jpg",
+   "summary": "Which 2 days had the biggest NFT liquidity boost this week? Saturday week in review: seven daily boosts of 1 FUSD each into ANON Revenue Share NFTs on Liquid NFTs (Polygon), from Sunday 29 November to Saturday 5 December. The liquidity added each day, as shown on the page in USD, was $1.07, $1.08, $1.07, $1.07, $1.08, $1.07 and $1.07, so Monday and Thursday tied for the biggest. Together that is $7.51 (7 FUSD), taking the liquidity on the page from $7,406.81 to $7,414.32, at the time of writing. Today we donated 1 FUSD, from $7,413.25 to $7,414.32. Day 118 of 365. Check it on-chain.\nFun fact: Sean McGowan took 118 days to row solo across the Atlantic, the first Irish man to do it…",
+   "description": "Which 2 days had the biggest NFT liquidity boost this week? Saturday week in review: seven daily boosts of 1 FUSD each into ANON Revenue Share NFTs on Liquid NFTs (Polygon), from Sunday 29 November to Saturday 5 December. The liquidity added each day, as shown on the page in USD, was $1.07, $1.08, $1.07, $1.07, $1.08, $1.07 and $1.07, so Monday and Thursday tied for the biggest. Together that is $7.51 (7 FUSD), taking the liquidity on the page from $7,406.81 to $7,414.32, at the time of writing. Today we donated 1 FUSD, from $7,413.25 to $7,414.32. Day 118 of 365. Check it on-chain.\n\nFun fact: Sean McGowan took 118 days to row solo across the Atlantic, the first Irish man to do it unassisted. We are on Day 118 of our daily boosts, the same number of days. Source: https://www.limerickpost.ie/2010/05/06/sean-rows-in-to-history-books/\n\nWhich 2 days did you guess? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid (direct link, not a referral; 17 of 250 minted at the time of writing): https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
+  },
   {
    "id": "03HwXNb6Afg",
    "title": "What is NFT liquidity? A collection spotlight",
@@ -2770,5 +2786,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-04T07:07:03Z"
+ "updated": "2026-12-05T09:31:54Z"
 }

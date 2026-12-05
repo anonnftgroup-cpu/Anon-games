@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "15ysXSsfVf0",
+   "title": "Which 2 days had the biggest NFT liquidity boost this week?",
+   "date": "2026-12-05",
+   "published": "2026-12-05T09:30:00+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/15ysXSsfVf0",
+   "thumb": "https://i.ytimg.com/vi/15ysXSsfVf0/mqdefault.jpg"
+  },
+  {
    "id": "x3AjZmliwQ8",
    "title": "ANON Sky Defence: can you beat 2,350 on wave 3? Free browser game",
    "date": "2026-12-04",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/dAOAXfYOUAE",
    "thumb": "https://i.ytimg.com/vi/dAOAXfYOUAE/mqdefault.jpg"
-  },
-  {
-   "id": "iWgwm38ho3o",
-   "title": "Free ANON Crossing in your browser, no download | Dare: beat 160",
-   "date": "2026-12-03",
-   "published": "2026-12-03T17:03:50+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/iWgwm38ho3o",
-   "thumb": "https://i.ytimg.com/vi/iWgwm38ho3o/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-04T20:11:35Z"
+ "updated": "2026-12-05T09:32:44Z"
 }
