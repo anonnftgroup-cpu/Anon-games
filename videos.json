@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "9I0nnWnOxls",
+   "title": "Stocking Filler Season: ANON Journal, Sticker and Card",
+   "date": "2026-12-05",
+   "published": "2026-12-05T11:15:21+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/9I0nnWnOxls",
+   "thumb": "https://i.ytimg.com/vi/9I0nnWnOxls/mqdefault.jpg"
+  },
+  {
    "id": "15ysXSsfVf0",
    "title": "Which 2 days had the biggest NFT liquidity boost this week?",
    "date": "2026-12-05",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/03HwXNb6Afg",
    "thumb": "https://i.ytimg.com/vi/03HwXNb6Afg/mqdefault.jpg"
-  },
-  {
-   "id": "dAOAXfYOUAE",
-   "title": "Can you beat 3,054 on wave 2 in ANON Bug Blaster? Free browser game",
-   "date": "2026-12-03",
-   "published": "2026-12-03T20:02:24+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/dAOAXfYOUAE",
-   "thumb": "https://i.ytimg.com/vi/dAOAXfYOUAE/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-05T09:32:44Z"
+ "updated": "2026-12-05T11:16:02Z"
 }
