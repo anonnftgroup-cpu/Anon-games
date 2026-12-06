@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "jldBzgTsbEM",
+   "title": "Free ANON Mahjong in your browser, no download | Dare: beat 1,385",
+   "date": "2026-12-06",
+   "published": "2026-12-06T17:02:59+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/jldBzgTsbEM",
+   "thumb": "https://i.ytimg.com/vi/jldBzgTsbEM/mqdefault.jpg"
+  },
+  {
    "id": "GhUZSdJv7gE",
    "title": "Where Does Your NFT Mint Money Actually Go?",
    "date": "2026-12-06",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/15ysXSsfVf0",
    "thumb": "https://i.ytimg.com/vi/15ysXSsfVf0/mqdefault.jpg"
-  },
-  {
-   "id": "x3AjZmliwQ8",
-   "title": "ANON Sky Defence: can you beat 2,350 on wave 3? Free browser game",
-   "date": "2026-12-04",
-   "published": "2026-12-04T20:09:27+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/x3AjZmliwQ8",
-   "thumb": "https://i.ytimg.com/vi/x3AjZmliwQ8/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-06T16:49:05Z"
+ "updated": "2026-12-06T17:04:45Z"
 }
