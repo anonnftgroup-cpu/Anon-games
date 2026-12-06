@@ -3,6 +3,24 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "pnlngYk0oHI",
+   "title": "NFT liquidity boosts, one week on-chain: 30 Nov to 6 Dec 2026 (Days 113-119)",
+   "date": "2026-12-06",
+   "published": "2026-12-06T10:42:21+00:00",
+   "short": false,
+   "url": "https://www.youtube.com/watch?v=pnlngYk0oHI",
+   "thumb": "https://i.ytimg.com/vi/pnlngYk0oHI/mqdefault.jpg"
+  },
+  {
+   "id": "LaLiSX5AwHs",
+   "title": "How long does an NFT liquidity boost take? Sunday proof",
+   "date": "2026-12-06",
+   "published": "2026-12-06T10:38:47+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/LaLiSX5AwHs",
+   "thumb": "https://i.ytimg.com/vi/LaLiSX5AwHs/mqdefault.jpg"
+  },
+  {
    "id": "j8qYNLxtuJE",
    "title": "Free ANON Forest Runner in your browser, no download | Dare: beat 43 metres and 5 gems",
    "date": "2026-12-05",
@@ -55,25 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/PuffYFGOsPo",
    "thumb": "https://i.ytimg.com/vi/PuffYFGOsPo/mqdefault.jpg"
-  },
-  {
-   "id": "SRXhIKQVCYI",
-   "title": "What Happens When You Redeem an NFT?",
-   "date": "2026-12-04",
-   "published": "2026-12-04T14:36:24+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/SRXhIKQVCYI",
-   "thumb": "https://i.ytimg.com/vi/SRXhIKQVCYI/mqdefault.jpg"
-  },
-  {
-   "id": "YH2RYZqLAF0",
-   "title": "Kung Fu Saga Trial Field: Chen Yuda Sends You In",
-   "date": "2026-12-04",
-   "published": "2026-12-04T13:41:36+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/YH2RYZqLAF0",
-   "thumb": "https://i.ytimg.com/vi/YH2RYZqLAF0/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-05T17:05:05Z"
+ "updated": "2026-12-06T10:44:34Z"
 }
