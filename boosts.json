@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 169,
- "days": 100,
+ "count": 170,
+ "days": 101,
  "videos": [
+  {
+   "id": "dc-nBSEOAgc",
+   "title": "The screen said failed. Did this NFT boost go through?",
+   "published": "2026-12-07T12:02:33+00:00",
+   "short": true,
+   "day": 120,
+   "boost_date": "2026-12-07",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$5.36",
+   "amount_usd": 5.36,
+   "amount_fusd": 5.0,
+   "url": "https://www.youtube.com/shorts/dc-nBSEOAgc",
+   "thumb": "https://i.ytimg.com/vi/dc-nBSEOAgc/mqdefault.jpg",
+   "summary": "The screen said failed. Did it actually go through? Yes. On Monday 7 December 2026, 5 FUSD (about $5.36) donated to ANON Revenue Share NFTs on Liquid NFTs (Polygon), sent 1 FUSD at a time. An error message showed on screen, so we checked on-chain: all 5 donations of 1 FUSD were confirmed on Polygon (10:38, 10:38, 10:39, 11:12 and 11:36 UK time). Liquidity on the page went from $7,415.40 (Sunday) to $7,420.76, at the time of writing. Up $5.36. Day 120 of 365. The wallet approve and sign steps are hidden for privacy. Check it on-chain.\nFun fact: Rudiger Koch lived in an underwater capsule off Panama for 120 days, a Guinness World Records title at the time of writing. We are on Day 120 of our…",
+   "description": "The screen said failed. Did it actually go through? Yes. On Monday 7 December 2026, 5 FUSD (about $5.36) donated to ANON Revenue Share NFTs on Liquid NFTs (Polygon), sent 1 FUSD at a time. An error message showed on screen, so we checked on-chain: all 5 donations of 1 FUSD were confirmed on Polygon (10:38, 10:38, 10:39, 11:12 and 11:36 UK time). Liquidity on the page went from $7,415.40 (Sunday) to $7,420.76, at the time of writing. Up $5.36. Day 120 of 365. The wallet approve and sign steps are hidden for privacy. Check it on-chain.\n\nTip: if a screen says a transaction failed, check the chain before you try again, so you know what really happened.\n\nFun fact: Rudiger Koch lived in an underwater capsule off Panama for 120 days, a Guinness World Records title at the time of writing. We are on Day 120 of our daily boosts. Source: https://www.guinnessworldrecords.com/world-records/454487-longest-time-spent-living-in-an-underwater-fixed-habitat-by-a-male\n\nDo you check the screen or the chain first? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid (direct link, not a referral; 17 of 250 minted at the time of writing): https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
+  },
   {
    "id": "pnlngYk0oHI",
    "title": "NFT liquidity boosts, one week on-chain: 30 Nov to 6 Dec 2026 (Days 113-119)",
@@ -2818,5 +2834,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-06T14:26:44Z"
+ "updated": "2026-12-07T14:38:55Z"
 }
