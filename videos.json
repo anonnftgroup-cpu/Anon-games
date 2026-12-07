@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "z-_Glt97WVM",
+   "title": "Is an NFT Only Worth What the Next Buyer Pays?",
+   "date": "2026-12-07",
+   "published": "2026-12-07T14:37:01+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/z-_Glt97WVM",
+   "thumb": "https://i.ytimg.com/vi/z-_Glt97WVM/mqdefault.jpg"
+  },
+  {
    "id": "dc-nBSEOAgc",
    "title": "The screen said failed. Did this NFT boost go through?",
    "date": "2026-12-07",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/LaLiSX5AwHs",
    "thumb": "https://i.ytimg.com/vi/LaLiSX5AwHs/mqdefault.jpg"
-  },
-  {
-   "id": "j8qYNLxtuJE",
-   "title": "Free ANON Forest Runner in your browser, no download | Dare: beat 43 metres and 5 gems",
-   "date": "2026-12-05",
-   "published": "2026-12-05T17:03:42+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/j8qYNLxtuJE",
-   "thumb": "https://i.ytimg.com/vi/j8qYNLxtuJE/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-07T12:04:55Z"
+ "updated": "2026-12-07T14:39:31Z"
 }
