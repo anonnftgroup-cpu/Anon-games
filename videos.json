@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "Ur2pcUOJYbI",
+   "title": "Free ANON Barrel Climb in your browser, no download | Dare: beat 600 with 2 hearts",
+   "date": "2026-12-07",
+   "published": "2026-12-07T17:09:16+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/Ur2pcUOJYbI",
+   "thumb": "https://i.ytimg.com/vi/Ur2pcUOJYbI/mqdefault.jpg"
+  },
+  {
    "id": "z-_Glt97WVM",
    "title": "Is an NFT Only Worth What the Next Buyer Pays?",
    "date": "2026-12-07",
@@ -64,16 +73,7 @@
    "short": false,
    "url": "https://www.youtube.com/watch?v=pnlngYk0oHI",
    "thumb": "https://i.ytimg.com/vi/pnlngYk0oHI/mqdefault.jpg"
-  },
-  {
-   "id": "LaLiSX5AwHs",
-   "title": "How long does an NFT liquidity boost take? Sunday proof",
-   "date": "2026-12-06",
-   "published": "2026-12-06T10:38:47+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/LaLiSX5AwHs",
-   "thumb": "https://i.ytimg.com/vi/LaLiSX5AwHs/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-07T14:39:31Z"
+ "updated": "2026-12-07T17:10:46Z"
 }
