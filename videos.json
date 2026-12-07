@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "dc-nBSEOAgc",
+   "title": "The screen said failed. Did this NFT boost go through?",
+   "date": "2026-12-07",
+   "published": "2026-12-07T12:02:33+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/dc-nBSEOAgc",
+   "thumb": "https://i.ytimg.com/vi/dc-nBSEOAgc/mqdefault.jpg"
+  },
+  {
    "id": "Ni-d_HcWMlk",
    "title": "Screen-free gift idea? Anon Colouring Book on Amazon UK",
    "date": "2026-12-07",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/j8qYNLxtuJE",
    "thumb": "https://i.ytimg.com/vi/j8qYNLxtuJE/mqdefault.jpg"
-  },
-  {
-   "id": "dNjtkBEc5qo",
-   "title": "Does Owning an NFT Mean You Own the Art?",
-   "date": "2026-12-05",
-   "published": "2026-12-05T14:26:48+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/dNjtkBEc5qo",
-   "thumb": "https://i.ytimg.com/vi/dNjtkBEc5qo/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-07T11:19:50Z"
+ "updated": "2026-12-07T12:04:55Z"
 }
