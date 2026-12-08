@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 170,
- "days": 101,
+ "count": 171,
+ "days": 102,
  "videos": [
+  {
+   "id": "hhRGZQYeeGY",
+   "title": "Can you spot what changed on this NFT page?",
+   "published": "2026-12-08T13:34:31+00:00",
+   "short": true,
+   "day": 121,
+   "boost_date": "2026-12-08",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": null,
+   "amount_usd": null,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/hhRGZQYeeGY",
+   "thumb": "https://i.ytimg.com/vi/hhRGZQYeeGY/mqdefault.jpg",
+   "summary": "Can you spot what changed? Before: $7,420.76. After: $7,421.84. On Tuesday 8 December 2026, 1 FUSD was donated to ANON Revenue Share NFTs on Liquid NFTs (Polygon) as a Liquidity Boost. Liquidity on the page went up $1.08, at the time of writing. Day 121 of 365. The wallet approve and sign steps are hidden for privacy. Check it on-chain.\nFun fact: Susanne Huber-Curphey sailed solo around Antarctica in 121 days, the first woman to do it non-stop, according to the Ocean Cruising Club at the time of writing. We are on Day 121 of our daily boosts. Source\nWhat did you spot first? Tell us below.\nNot financial advice.\nMint a Grumpy Cat on Liquid (direct link, not a referral; 15 of 90 minted at…",
+   "description": "Can you spot what changed? Before: $7,420.76. After: $7,421.84. On Tuesday 8 December 2026, 1 FUSD was donated to ANON Revenue Share NFTs on Liquid NFTs (Polygon) as a Liquidity Boost. Liquidity on the page went up $1.08, at the time of writing. The screen showed a \"failed\" message again, so we checked on-chain: the donation of 1 FUSD was confirmed on Polygon at 13:10 UK time. Day 121 of 365. The wallet approve and sign steps are hidden for privacy. Check it on-chain.\n\nTip: if a screen says a transaction failed, check the chain before you try again, so you know what really happened.\n\nFun fact: Susanne Huber-Curphey sailed solo around Antarctica in 121 days, the first woman to do it non-stop, according to the Ocean Cruising Club at the time of writing. We are on Day 121 of our daily boosts. Source: https://liveicomcontent.azureedge.net/occfiles/Uploadedpdfs/20260203_20251123_164_Huber-Curphey,%20Susanne_La%20Longue%20Route.pdf\n\nWhat did you spot first? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint a Grumpy Cat on Liquid (direct link, not a referral; 15 of 90 minted at 23.36 FUSD at the time of writing): https://liquidnfts.finance/polygon/collection/0xc12527361B9561198514b9bA4b1EBe3c0f968c60/mint"
+  },
   {
    "id": "dc-nBSEOAgc",
    "title": "The screen said failed. Did this NFT boost go through?",
@@ -2834,5 +2850,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-07T12:04:41Z"
+ "updated": "2026-12-08T14:35:09Z"
 }
