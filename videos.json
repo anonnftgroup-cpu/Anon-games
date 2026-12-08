@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "hhRGZQYeeGY",
+   "title": "Can you spot what changed on this NFT page?",
+   "date": "2026-12-08",
+   "published": "2026-12-08T13:34:31+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/hhRGZQYeeGY",
+   "thumb": "https://i.ytimg.com/vi/hhRGZQYeeGY/mqdefault.jpg"
+  },
+  {
    "id": "_qy1AcXasWg",
    "title": "Can you beat ANON Paddle Duel on Medium? Free browser game",
    "date": "2026-12-07",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/jldBzgTsbEM",
    "thumb": "https://i.ytimg.com/vi/jldBzgTsbEM/mqdefault.jpg"
-  },
-  {
-   "id": "GhUZSdJv7gE",
-   "title": "Where Does Your NFT Mint Money Actually Go?",
-   "date": "2026-12-06",
-   "published": "2026-12-06T14:25:20+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/GhUZSdJv7gE",
-   "thumb": "https://i.ytimg.com/vi/GhUZSdJv7gE/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-07T20:30:05Z"
+ "updated": "2026-12-08T13:36:07Z"
 }
