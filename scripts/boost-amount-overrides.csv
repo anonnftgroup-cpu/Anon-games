@@ -1,0 +1,3 @@
+video_id,amount_usd,amount_fusd
+# Local fallback for boost amounts that the description parser cannot read. Fills only empty amounts; never overwrites existing ones.
+hhRGZQYeeGY,1.08,1.0
