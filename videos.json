@@ -3,15 +3,6 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
-   "id": "704GGR690PY",
-   "title": "Is the NFT Market Dead in 2026?",
-   "date": "2026-12-08",
-   "published": "2026-12-08T14:32:52+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/704GGR690PY",
-   "thumb": "https://i.ytimg.com/vi/704GGR690PY/mqdefault.jpg"
-  },
-  {
    "id": "hhRGZQYeeGY",
    "title": "Can you spot what changed on this NFT page?",
    "date": "2026-12-08",
@@ -73,7 +64,16 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/VxSgA5ld0M0",
    "thumb": "https://i.ytimg.com/vi/VxSgA5ld0M0/mqdefault.jpg"
+  },
+  {
+   "id": "jldBzgTsbEM",
+   "title": "Free ANON Mahjong in your browser, no download | Dare: beat 1,385",
+   "date": "2026-12-06",
+   "published": "2026-12-06T17:02:59+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/jldBzgTsbEM",
+   "thumb": "https://i.ytimg.com/vi/jldBzgTsbEM/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-08T14:35:09Z"
+ "updated": "2026-12-08T13:36:07Z"
 }

@@ -91,6 +91,39 @@ def parse_amount(desc):
     m = re.search(r'(\d{1,4}(?:\.\d+)?)\s*FUSD\s*(?:\(about[^)]*\)\s*)?(?:donated|entered|added|boost)', desc, re.I) or \
         re.search(r'(?:donated|donate|added)\s*(\d{1,4}(?:\.\d+)?)\s*FUSD', desc, re.I)
     if m: fusd = float(m.group(1))
+    # Added 8 Dec 2026: "1 FUSD was donated ..." / "went up $1.08" / "up $1.08". Only used when the patterns above found nothing.
+    if fusd is None:
+        m = re.search(r'(\d{1,4}(?:\.\d+)?)\s*FUSD\s+(?:was|were)\s+(?:donated|added)', desc, re.I)
+        if m: fusd = float(m.group(1))
+    if usd is None:
+        m = re.search(r'\b(?:went\s+)?up\s+(?:by\s+)?\$\s*(\d{1,4}(?:\.\d{1,2})?)(?![\d]|[.,]\d)', desc, re.I)
+        if m: usd = float(m.group(1))
+    return usd, fusd
+
+OVERRIDES = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'boost-amount-overrides.csv')
+
+def load_overrides():
+    """Local fallback keyed by video ID: video_id,amount_usd,amount_fusd (blank = not set). Used only to fill amounts that are still empty."""
+    out = {}
+    try:
+        import csv
+        with open(OVERRIDES, newline='') as f:
+            for row in csv.DictReader(r for r in f if r.strip() and not r.lstrip().startswith('#')):
+                vid = (row.get('video_id') or '').strip()
+                if not vid: continue
+                def num(k):
+                    v = (row.get(k) or '').strip().lstrip('$')
+                    return float(v) if v else None
+                out[vid] = (num('amount_usd'), num('amount_fusd'))
+    except FileNotFoundError:
+        pass
+    return out
+
+def apply_override(vid, usd, fusd, ov):
+    o = ov.get(vid)
+    if o:
+        if usd is None: usd = o[0]
+        if fusd is None: fusd = o[1]
     return usd, fusd
 
 def amount_text(usd, fusd):
@@ -135,6 +168,7 @@ def make(v, short, day=None, usd=None, fusd=None, collection=None):
     day = day or parse_day(title, desc)
     if usd is None and fusd is None:
         usd, fusd = parse_amount(desc)
+    usd, fusd = apply_override(v['id'], usd, fusd, load_overrides())
     collection = collection or parse_collection(title, desc)
     short = short or bool(re.search(r'#shorts?\b', title, re.I))
     return {'id': v['id'], 'title': clean_title(title), 'published': v['published'], 'short': short,
@@ -166,7 +200,9 @@ def save(videos, old):
 
 def main():
     old = load()
-    have = {v['id']: v for v in old.get('videos', [])}
+    import copy
+    old = copy.deepcopy(old)   # snapshot: entries below are edited in place, so compare against a copy
+    have = {v['id']: v for v in load().get('videos', [])}
     found, shorts, ok = {}, set(), False
     for url in FEEDS:
         try:
@@ -185,9 +221,12 @@ def main():
             cur = have[vid]
             if e['title'] and clean_title(e['title']) != cur['title'] or (e['description'] and e['description'] != cur.get('description')):
                 fresh = make(e, cur['short'] or vid in shorts)
-                for k in ('day', 'collection', 'amount', 'amount_usd', 'amount_fusd'):
+                for k in ('day', 'collection'):
                     if fresh[k] is None or cur.get('locked'):
                         fresh[k] = cur.get(k)
+                # Existing entries keep their stored amounts exactly (8 Dec 2026); only the override file may fill empty ones (below).
+                for k in ('amount', 'amount_usd', 'amount_fusd'):
+                    fresh[k] = cur.get(k)
                 fresh['boost_date'] = (DAY1 + datetime.timedelta(days=fresh['day'] - 1)).isoformat() if fresh['day'] else None
                 if cur.get('locked'): fresh['locked'] = True
                 have[vid] = fresh
@@ -195,6 +234,13 @@ def main():
         if is_boost(e['title'], e['description']):
             have[vid] = make(e, vid in shorts)
             print('new boost video:', vid, have[vid]['title'])
+    ov = load_overrides()
+    for vid, cur in have.items():
+        if vid in ov and not cur.get('locked') and (cur.get('amount_usd') is None or cur.get('amount_fusd') is None):
+            usd, fusd = apply_override(vid, cur.get('amount_usd'), cur.get('amount_fusd'), ov)
+            cur['amount_usd'], cur['amount_fusd'] = usd, fusd
+            cur['amount'] = amount_text(usd, fusd)
+            print('override applied:', vid, cur['amount'])
     save(list(have.values()), old)
     return 0
 
