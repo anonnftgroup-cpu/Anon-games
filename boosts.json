@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 171,
- "days": 102,
+ "count": 172,
+ "days": 103,
  "videos": [
+  {
+   "id": "Sb9F6IqYFN0",
+   "title": "What does the Liquidity number on an NFT page actually mean?",
+   "published": "2026-12-09T09:07:24+00:00",
+   "short": true,
+   "day": 122,
+   "boost_date": "2026-12-09",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.07",
+   "amount_usd": 1.07,
+   "amount_fusd": 1.0,
+   "url": "https://www.youtube.com/shorts/Sb9F6IqYFN0",
+   "thumb": "https://i.ytimg.com/vi/Sb9F6IqYFN0/mqdefault.jpg",
+   "summary": "What does Liquidity on an NFT page actually mean? On Liquid NFTs, it is the FUSD held inside a collection's NFTs, shown in dollars. On Wednesday 9 December 2026, 1 FUSD was donated to ANON Revenue Share NFTs on Liquid NFTs (Polygon) as a Liquidity Boost. Liquidity on the page went up $1.07, from $7,421.84 to $7,422.91, at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold 6,915.30 FUSD between them, from 124.59 to 226.36 FUSD each. Day 122 of 365. The wallet approve and sign steps are hidden for privacy. Check it on-chain.\nTip: the mint panel on Liquid NFTs shows Liquidity in both USD and FUSD, so you can match the FUSD figure on-chain.\nWe are on Day 122 of our daily boosts.…",
+   "description": "What does Liquidity on an NFT page actually mean? On Liquid NFTs, it is the FUSD held inside a collection's NFTs, shown in dollars. Here is today's evidence. On Wednesday 9 December 2026, 1 FUSD was donated to ANON Revenue Share NFTs on Liquid NFTs (Polygon) as a Liquidity Boost. Liquidity on the page went up $1.07, from $7,421.84 to $7,422.91, at the time of writing. The screen showed a \"failed\" message again, so we checked on-chain: the donation of 1 FUSD was confirmed on Polygon at 05:00 UK time. On-chain, 31 ANON Revenue Share NFTs now hold 6,915.30 FUSD between them, from 124.59 to 226.36 FUSD each. Day 122 of 365. The wallet approve and sign steps are hidden for privacy. Check it on-chain.\n\nTip: the mint panel on Liquid NFTs shows Liquidity in both USD and FUSD, so you can match the FUSD figure on-chain.\n\nFun fact: Jean-Luc Van den Heede sailed solo non-stop around the world, against the wind, in 122 days in 2004, according to World Sailing (WSSRC). We are on Day 122 of our daily boosts. Source: https://www.sailing.org/2004/03/09/122-days-14-hours-3-minutes-and-49-seconds/\n\nWhat do you check first on an NFT page? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint a Vengeance name on Liquid (direct link, not a referral; 41 of 100 minted at 46.73 FUSD at the time of writing): https://liquidnfts.finance/polygon/collection/0x55Ad83e37bb61AE56AA5E8bb5f174B995C04d7b2/mint"
+  },
   {
    "id": "hhRGZQYeeGY",
    "title": "Can you spot what changed on this NFT page?",
@@ -2850,5 +2866,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-08T13:44:32Z"
+ "updated": "2026-12-09T09:15:49Z"
 }
