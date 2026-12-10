@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 172,
- "days": 103,
+ "count": 173,
+ "days": 104,
  "videos": [
+  {
+   "id": "iq_86Jfa3Dk",
+   "title": "How Do You Put Real Backing Inside an NFT? 3 Simple Steps",
+   "published": "2026-12-10T12:51:40+00:00",
+   "short": true,
+   "day": 123,
+   "boost_date": "2026-12-10",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.07",
+   "amount_usd": 1.07,
+   "amount_fusd": 1.0,
+   "url": "https://www.youtube.com/shorts/iq_86Jfa3Dk",
+   "thumb": "https://i.ytimg.com/vi/iq_86Jfa3Dk/mqdefault.jpg",
+   "summary": "How do you put real backing inside an NFT? On Liquid NFTs it takes three simple steps. Step 1: open the collection page and note the Liquidity figure. Step 2: tap Donate Liquidity. Step 3: type the amount in FUSD and tap Donate, then approve in your wallet (the wallet steps are hidden for privacy).\nToday's evidence, Thursday 10 December 2026: 1 FUSD went into ANON Revenue Share NFTs on Liquid NFTs (Polygon) as a Liquidity Boost. The screen showed a \"failed\" message, so we checked on-chain: the donation of 1 FUSD was confirmed on Polygon at 11:29 UK time. Liquidity on the page went from $7,422.91 to $7,423.98, up $1.07, at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold…",
+   "description": "How do you put real backing inside an NFT? On Liquid NFTs it takes three simple steps. Step 1: open the collection page and note the Liquidity figure. Step 2: tap Donate Liquidity. Step 3: type the amount in FUSD and tap Donate, then approve in your wallet (the wallet steps are hidden for privacy).\n\nToday's evidence, Thursday 10 December 2026: 1 FUSD went into ANON Revenue Share NFTs on Liquid NFTs (Polygon) as a Liquidity Boost. The screen showed a \"failed\" message, so we checked on-chain: the donation of 1 FUSD was confirmed on Polygon at 11:29 UK time. Liquidity on the page went from $7,422.91 to $7,423.98, up $1.07, at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold 6,916.30 FUSD in total, from 124.62 to 226.39 FUSD each. Day 123 of 365. Check it on-chain:\nhttps://polygonscan.com/tx/0x5d861fca4d1a446296636a08815a2977c737855eec4347fb58360d459040d4b3\n\nFun fact: Andrew Nicholson cycled around the world in 123 days in 2015, a speed record at the time, according to The Guardian. We are on Day 123 of our daily boosts. Source: https://www.theguardian.com/world/2015/dec/15/around-the-world-in-123-days-new-zealander-breaks-cycling-record\n\nDid you know an NFT could hold backing? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint the first ANON collection, ANON Revenue Share NFTs, on Liquid (direct link, not a referral; 40 of 100 minted at 233.64 FUSD at the time of writing): https://liquidnfts.finance/polygon/collection/0xF220a2b73d9549BaEE2655Cf5707cCCC35212144/mint"
+  },
   {
    "id": "Sb9F6IqYFN0",
    "title": "What does the Liquidity number on an NFT page actually mean?",
@@ -2866,5 +2882,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-09T09:15:49Z"
+ "updated": "2026-12-10T12:56:25Z"
 }
