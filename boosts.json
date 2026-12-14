@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 177,
- "days": 107,
+ "count": 178,
+ "days": 108,
  "videos": [
+  {
+   "id": "rjSyd-9xYwY",
+   "title": "Did This 1 FUSD NFT Donation Really Go Through? A Monday Check",
+   "published": "2026-12-14T09:00:00+00:00",
+   "short": true,
+   "day": 127,
+   "boost_date": "2026-12-14",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.08",
+   "amount_usd": 1.08,
+   "amount_fusd": 1.0,
+   "url": "https://www.youtube.com/shorts/rjSyd-9xYwY",
+   "thumb": "https://i.ytimg.com/vi/rjSyd-9xYwY/mqdefault.jpg",
+   "summary": "Did this 1 FUSD NFT donation really go through? Day 127 of 365: this Monday morning's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). The screen showed a green \"Liquidity donated successfully\" message, and on-chain the donation of 1 FUSD was confirmed on Polygon at 06:38 UK time. After a refresh, Liquidity on the page went from $7,427.20 to $7,428.28, up $1.08, at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold 6,920.30 FUSD in total, from 124.75 to 226.52 FUSD each. Check it on-chain\nFun fact: NASA astronaut Suni Williams spent 127 days on the International Space Station in 2012. We are on Day 127 of our daily boosts. Source\nDo you check…",
+   "description": "Did this 1 FUSD NFT donation really go through? Day 127 of 365: this Monday morning's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). The screen showed a green \"Liquidity donated successfully\" message, and on-chain the donation of 1 FUSD was confirmed on Polygon at 06:38 UK time. After a refresh, Liquidity on the page went from $7,427.20 to $7,428.28, up $1.08, at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold 6,920.30 FUSD in total, from 124.75 to 226.52 FUSD each. Check it on-chain:\nhttps://polygonscan.com/tx/0xa14e32b22af6fbd03d94b534676fd3e400b6d349163b70d2d10d05309c48f2d5\n\nFun fact: NASA astronaut Suni Williams spent 127 days on the International Space Station in 2012. We are on Day 127 of our daily boosts. Source: https://www.nasa.gov/news-release/nasa-astronaut-suni-williams-retires/\n\nDo you check the chain before you trust a screen? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid (direct link, not a referral; 17 of 250 minted at 100 FUSD at the time of writing): https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
+  },
   {
    "id": "JDaTwp4d06k",
    "title": "What Did 7 Days of NFT Liquidity Boosts Add Up To? 7 to 13 Dec 2026 (Days 120-126)",
@@ -2946,5 +2962,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-13T10:53:50Z"
+ "updated": "2026-12-14T07:11:52Z"
 }
