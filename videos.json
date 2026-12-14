@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "fShSCgfdlqk",
+   "title": "Kung Fu Saga Quest Guide: 148,000 EXP hand-in vs 137 per mob",
+   "date": "2026-12-14",
+   "published": "2026-12-14T12:23:11+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/fShSCgfdlqk",
+   "thumb": "https://i.ytimg.com/vi/fShSCgfdlqk/mqdefault.jpg"
+  },
+  {
    "id": "rjSyd-9xYwY",
    "title": "Did This 1 FUSD NFT Donation Really Go Through? A Monday Check",
    "date": "2026-12-14",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/XNzkEfOjteo",
    "thumb": "https://i.ytimg.com/vi/XNzkEfOjteo/mqdefault.jpg"
-  },
-  {
-   "id": "JDaTwp4d06k",
-   "title": "What Did 7 Days of NFT Liquidity Boosts Add Up To? 7 to 13 Dec 2026 (Days 120-126)",
-   "date": "2026-12-13",
-   "published": "2026-12-13T10:47:49+00:00",
-   "short": false,
-   "url": "https://www.youtube.com/watch?v=JDaTwp4d06k",
-   "thumb": "https://i.ytimg.com/vi/JDaTwp4d06k/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-14T09:15:56Z"
+ "updated": "2026-12-14T12:24:03Z"
 }
