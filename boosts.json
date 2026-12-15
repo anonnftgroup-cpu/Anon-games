@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 178,
- "days": 108,
+ "count": 179,
+ "days": 109,
  "videos": [
+  {
+   "id": "Ec1DuhFDSiU",
+   "title": "Can You Spot What Changed on This NFT Page? A 1 FUSD Before and After",
+   "published": "2026-12-15T09:00:12+00:00",
+   "short": true,
+   "day": 128,
+   "boost_date": "2026-12-15",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.07",
+   "amount_usd": 1.07,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/Ec1DuhFDSiU",
+   "thumb": "https://i.ytimg.com/vi/Ec1DuhFDSiU/mqdefault.jpg",
+   "summary": "Can you spot what changed on this NFT page? Day 128 of 365: this Tuesday morning's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). The screen showed a green \"Liquidity donated successfully\" message, and on-chain the 1 FUSD donation was confirmed on Polygon at 06:19 UK time. After a refresh, Liquidity on the page went from $7,428.28 to $7,429.35, up $1.07, at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold 6,921.30 FUSD in total, from 124.78 to 226.55 FUSD each. Check it on-chain\nFun fact: NASA astronaut David Wolf spent 119 days aboard Mir and 128 days in orbit in total on a mission that ended in January 1998. We are on Day 128 of our…",
+   "description": "Can you spot what changed on this NFT page? Day 128 of 365: this Tuesday morning's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). The screen showed a green \"Liquidity donated successfully\" message, and on-chain the 1 FUSD donation was confirmed on Polygon at 06:19 UK time. After a refresh, Liquidity on the page went from $7,428.28 to $7,429.35, up $1.07, at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold 6,921.30 FUSD in total, from 124.78 to 226.55 FUSD each. Check it on-chain:\nhttps://polygonscan.com/tx/0x908d7a40ab8b92f64c65d6c0a8f6b3a5a198e23b3dfec76b43e63c3448682122\n\nFun fact: NASA astronaut David Wolf spent 119 days aboard Mir and 128 days in orbit in total on a mission that ended in January 1998. We are on Day 128 of our daily boosts. Source: https://www.nasa.gov/mission/sts-89/\n\nDid you spot the change before the reveal? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint a Grumpy Cat on Liquid (direct link, not a referral; 15 of 90 minted at 23.36 FUSD at the time of writing): https://liquidnfts.finance/polygon/collection/0xc12527361B9561198514b9bA4b1EBe3c0f968c60/mint"
+  },
   {
    "id": "rjSyd-9xYwY",
    "title": "Did This 1 FUSD NFT Donation Really Go Through? A Monday Check",
@@ -2962,5 +2978,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-14T07:11:52Z"
+ "updated": "2026-12-15T09:17:19Z"
 }
