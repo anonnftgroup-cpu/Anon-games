@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 172,
- "days": 103,
+ "count": 173,
+ "days": 104,
  "videos": [
+  {
+   "id": "ficp6tdb07g",
+   "title": "Why Did 1 FUSD Add $1.07 to This NFT's Liquidity?",
+   "published": "2026-12-16T10:50:49+00:00",
+   "short": true,
+   "day": 129,
+   "boost_date": "2026-12-16",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.07",
+   "amount_usd": 1.07,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/ficp6tdb07g",
+   "thumb": "https://i.ytimg.com/vi/ficp6tdb07g/mqdefault.jpg",
+   "summary": "Why did 1 FUSD add $1.07 to this NFT's Liquidity? Day 129 of 365: today's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, Liquidity on the page was $7,429.35. After the green \"Liquidity donated successfully\" message and a refresh, it was $7,430.42, up $1.07, at the time of writing.\nWhy not exactly $1? FUSD is pegged to one US dollar, but it trades a little above it, at about $1.07 per FUSD at the time of writing. So 1 FUSD of backing added on-chain shows on the page as about $1.07. On-chain, the 1 FUSD donation was confirmed on Polygon at 10:23 UK time, and 31 ANON Revenue Share NFTs now hold 6,922.30 FUSD in total, from 124.82 to 226.58…",
+   "description": "Why did 1 FUSD add $1.07 to this NFT's Liquidity? Day 129 of 365: today's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, Liquidity on the page was $7,429.35. After the green \"Liquidity donated successfully\" message and a refresh, it was $7,430.42, up $1.07, at the time of writing.\n\nWhy not exactly $1? FUSD is pegged to one US dollar, but it trades a little above it, at about $1.07 per FUSD at the time of writing. So 1 FUSD of backing added on-chain shows on the page as about $1.07. On-chain, the 1 FUSD donation was confirmed on Polygon at 10:23 UK time, and 31 ANON Revenue Share NFTs now hold 6,922.30 FUSD in total, from 124.82 to 226.58 FUSD each. The wallet approve and sign steps are hidden for privacy. Check it on-chain:\nhttps://polygonscan.com/tx/0x04989e9a41e05ba17757a3f25df7bab175554b6bf4edb7093a03c7a0fb2bb060\n\nFun fact: Pat Farmer ran 10,000 kilometres in 129 days in 1999, a world record at the time. We are on Day 129 of our daily boosts. Source: https://www.patfarmer.com/run-history\n\nWhat would you like explained next? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint a Vengeance name on Liquid (direct link, not a referral; 41 of 100 minted at 46.73 FUSD at the time of writing): https://liquidnfts.finance/polygon/collection/0x55Ad83e37bb61AE56AA5E8bb5f174B995C04d7b2/mint"
+  },
   {
    "id": "Ec1DuhFDSiU",
    "title": "Can You Spot What Changed on This NFT Page? A 1 FUSD Before and After",
@@ -2866,5 +2882,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-15T20:08:01Z"
+ "updated": "2026-12-16T11:05:33Z"
 }

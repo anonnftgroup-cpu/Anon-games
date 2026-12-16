@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "ficp6tdb07g",
+   "title": "Why Did 1 FUSD Add $1.07 to This NFT's Liquidity?",
+   "date": "2026-12-16",
+   "published": "2026-12-16T10:50:49+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/ficp6tdb07g",
+   "thumb": "https://i.ytimg.com/vi/ficp6tdb07g/mqdefault.jpg"
+  },
+  {
    "id": "u2Yd1tJ_6Mc",
    "title": "Free ANON Sudoku: Zero Mistakes at 0:37, Can You Match It?",
    "date": "2026-12-15",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/AMy2cxwOTaE",
    "thumb": "https://i.ytimg.com/vi/AMy2cxwOTaE/mqdefault.jpg"
-  },
-  {
-   "id": "jSOqIgFrTT4",
-   "title": "Free ANON Minesweeper: Can You Clear 10 Skulls Safely?",
-   "date": "2026-12-14",
-   "published": "2026-12-14T17:13:40+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/jSOqIgFrTT4",
-   "thumb": "https://i.ytimg.com/vi/jSOqIgFrTT4/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-15T20:08:02Z"
+ "updated": "2026-12-16T11:05:33Z"
 }
