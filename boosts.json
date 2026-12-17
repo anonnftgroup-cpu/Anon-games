@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 173,
- "days": 104,
+ "count": 174,
+ "days": 105,
  "videos": [
+  {
+   "id": "C7UyCvYeM78",
+   "title": "How Do You Add Liquidity to an NFT? 3 Simple Steps",
+   "published": "2026-12-17T09:00:31+00:00",
+   "short": true,
+   "day": 130,
+   "boost_date": "2026-12-17",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.08",
+   "amount_usd": 1.08,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/C7UyCvYeM78",
+   "thumb": "https://i.ytimg.com/vi/C7UyCvYeM78/mqdefault.jpg",
+   "summary": "How do you add liquidity to an NFT? Here it is in three simple steps, using today's real Liquidity Boost on Liquid NFTs (Polygon). Day 130 of 365.\nStep 1: open the collection page and find Liquidity. For ANON Revenue Share NFTs it read $7,430.42 before the boost.\nStep 2: tap Donate Liquidity and type the amount. Today it was 1 FUSD.\nStep 3: confirm in your wallet. You get a green \"Liquidity donated successfully\" message. The wallet approve and sign steps are hidden for privacy.\nAfter a refresh, Liquidity read $7,431.50, up $1.08, at the time of writing. FUSD is pegged to one US dollar but trades a little above it, which is why 1 FUSD shows as about $1.08 on the page. On-chain, the 1 FUSD…",
+   "description": "How do you add liquidity to an NFT? Here it is in three simple steps, using today's real Liquidity Boost on Liquid NFTs (Polygon). Day 130 of 365.\n\nStep 1: open the collection page and find Liquidity. For ANON Revenue Share NFTs it read $7,430.42 before the boost.\nStep 2: tap Donate Liquidity and type the amount. Today it was 1 FUSD.\nStep 3: confirm in your wallet. You get a green \"Liquidity donated successfully\" message. The wallet approve and sign steps are hidden for privacy.\n\nAfter a refresh, Liquidity read $7,431.50, up $1.08, at the time of writing. FUSD is pegged to one US dollar but trades a little above it, which is why 1 FUSD shows as about $1.08 on the page. On-chain, the 1 FUSD donation was confirmed on Polygon at 08:32 UK time, and 31 ANON Revenue Share NFTs now hold 6,923.30 FUSD in total, from 124.85 to 226.62 FUSD each. Check it on-chain:\nhttps://polygonscan.com/tx/0xb61d0de644dafa72bd93660e39ead8a97408cb2b42b0101c31161492894f81c3\n\nFun fact: Cole Brauer sailed solo nonstop around the world in 130 days, the first American woman to do it. We are on Day 130 of our daily boosts. Source: https://en.wikipedia.org/wiki/Cole_Brauer\n\nWhich step would you like explained next? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint the first ANON collection on Liquid, ANON Revenue Share NFTs (direct link, not a referral; 40 of 100 minted at 233.64 FUSD at the time of writing): https://liquidnfts.finance/polygon/collection/0xF220a2b73d9549BaEE2655Cf5707cCCC35212144/mint"
+  },
   {
    "id": "ficp6tdb07g",
    "title": "Why Did 1 FUSD Add $1.07 to This NFT's Liquidity?",
@@ -2882,5 +2898,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-16T11:05:33Z"
+ "updated": "2026-12-17T09:01:52Z"
 }
