@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "0BPJj9GXtXo",
+   "title": "Do NFT Perks Come With the Token?",
+   "date": "2026-12-19",
+   "published": "2026-12-19T14:23:42+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/0BPJj9GXtXo",
+   "thumb": "https://i.ytimg.com/vi/0BPJj9GXtXo/mqdefault.jpg"
+  },
+  {
    "id": "Cq5tHY3xsxM",
    "title": "Kung Fu Saga Free to Play: Level 69 to 76, VIP 0",
    "date": "2026-12-19",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/rO2XFbrVVmc",
    "thumb": "https://i.ytimg.com/vi/rO2XFbrVVmc/mqdefault.jpg"
-  },
-  {
-   "id": "A0SS3bvYQcY",
-   "title": "What Sits Behind an ANON Revenue Share NFT?",
-   "date": "2026-12-18",
-   "published": "2026-12-18T09:01:04+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/A0SS3bvYQcY",
-   "thumb": "https://i.ytimg.com/vi/A0SS3bvYQcY/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-19T12:08:40Z"
+ "updated": "2026-12-19T14:24:55Z"
 }
