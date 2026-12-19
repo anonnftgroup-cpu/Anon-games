@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "KvOix-ykWxg",
+   "title": "Free ANON Lantern Maze: Can You Beat 3,010?",
+   "date": "2026-12-19",
+   "published": "2026-12-19T17:07:01+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/KvOix-ykWxg",
+   "thumb": "https://i.ytimg.com/vi/KvOix-ykWxg/mqdefault.jpg"
+  },
+  {
    "id": "0BPJj9GXtXo",
    "title": "Do NFT Perks Come With the Token?",
    "date": "2026-12-19",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/XR8sfM_GyyY",
    "thumb": "https://i.ytimg.com/vi/XR8sfM_GyyY/mqdefault.jpg"
-  },
-  {
-   "id": "rO2XFbrVVmc",
-   "title": "Kung Fu Saga Evilwind Pass at Level 75: Good Spies",
-   "date": "2026-12-18",
-   "published": "2026-12-18T12:07:10+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/rO2XFbrVVmc",
-   "thumb": "https://i.ytimg.com/vi/rO2XFbrVVmc/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-19T14:24:55Z"
+ "updated": "2026-12-19T17:08:18Z"
 }
