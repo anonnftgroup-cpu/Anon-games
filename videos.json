@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "STlekBuIaZE",
+   "title": "Free ANON Bug Blaster: Can You Clear Wave 3?",
+   "date": "2026-12-19",
+   "published": "2026-12-19T20:07:46+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/STlekBuIaZE",
+   "thumb": "https://i.ytimg.com/vi/STlekBuIaZE/mqdefault.jpg"
+  },
+  {
    "id": "KvOix-ykWxg",
    "title": "Free ANON Lantern Maze: Can You Beat 3,010?",
    "date": "2026-12-19",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/h-lRReMjrmw",
    "thumb": "https://i.ytimg.com/vi/h-lRReMjrmw/mqdefault.jpg"
-  },
-  {
-   "id": "XR8sfM_GyyY",
-   "title": "How to Check NFT Supply and Holders Before You Buy",
-   "date": "2026-12-18",
-   "published": "2026-12-18T14:28:34+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/XR8sfM_GyyY",
-   "thumb": "https://i.ytimg.com/vi/XR8sfM_GyyY/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-19T17:08:18Z"
+ "updated": "2026-12-19T20:08:47Z"
 }
