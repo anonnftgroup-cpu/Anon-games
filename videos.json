@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "0bws-0JOQLQ",
+   "title": "What Did 7 Days of NFT Liquidity Boosts Change?",
+   "date": "2026-12-19",
+   "published": "2026-12-19T09:00:14+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/0bws-0JOQLQ",
+   "thumb": "https://i.ytimg.com/vi/0bws-0JOQLQ/mqdefault.jpg"
+  },
+  {
    "id": "eE1Ka8PcAZY",
    "title": "Free ANON Pyramid Hop: 800 Points, 8 Targets Left",
    "date": "2026-12-18",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/mQbFAZKIaWk",
    "thumb": "https://i.ytimg.com/vi/mQbFAZKIaWk/mqdefault.jpg"
-  },
-  {
-   "id": "4oLVpF3QEAo",
-   "title": "Does a Failed NFT Transaction Still Cost Gas?",
-   "date": "2026-12-17",
-   "published": "2026-12-17T14:27:02+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/4oLVpF3QEAo",
-   "thumb": "https://i.ytimg.com/vi/4oLVpF3QEAo/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-18T20:14:11Z"
+ "updated": "2026-12-19T09:05:45Z"
 }

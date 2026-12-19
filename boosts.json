@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 175,
- "days": 106,
+ "count": 176,
+ "days": 107,
  "videos": [
+  {
+   "id": "0bws-0JOQLQ",
+   "title": "What Did 7 Days of NFT Liquidity Boosts Change?",
+   "published": "2026-12-19T09:00:14+00:00",
+   "short": true,
+   "day": 132,
+   "boost_date": "2026-12-19",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.07",
+   "amount_usd": 1.07,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/0bws-0JOQLQ",
+   "thumb": "https://i.ytimg.com/vi/0bws-0JOQLQ/mqdefault.jpg",
+   "summary": "What did 7 days of NFT Liquidity Boosts change? Day 132 of 365.\nDay by day, the page's Liquidity went up $1.07 on Sunday, $1.08 on Monday, $1.07 on Tuesday, $1.07 on Wednesday, $1.08 on Thursday, $1.07 on Friday and $1.07 today. Over the week it moved from $7,426.13 to $7,433.64, up $7.51, at the time of writing.\nToday's boost: before it, the page showed $7,432.57 USD in Liquidity. We added a 1 FUSD Liquidity Boost straight into the collection (wallet approve and sign steps hidden for privacy) and got the green \"Liquidity donated successfully!\" banner. After a refresh, Liquidity read $7,433.64 USD, up $1.07.\nOn-chain, today's 1 FUSD donation was confirmed on Polygon at 06:43 UK time, and 31…",
+   "description": "What did 7 days of NFT Liquidity Boosts change? Here is the week in review, Sunday 13 to Saturday 19 December 2026: seven 1 FUSD Liquidity Boosts, one each day, into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Day 132 of 365.\n\nDay by day, the page's Liquidity went up $1.07 on Sunday, $1.08 on Monday, $1.07 on Tuesday, $1.07 on Wednesday, $1.08 on Thursday, $1.07 on Friday and $1.07 today. Over the week it moved from $7,426.13 to $7,433.64, up $7.51, at the time of writing.\n\nToday's boost: before it, the page showed $7,432.57 USD in Liquidity. We added a 1 FUSD Liquidity Boost straight into the collection (wallet approve and sign steps hidden for privacy) and got the green \"Liquidity donated successfully!\" banner. After a refresh, Liquidity read $7,433.64 USD, up $1.07.\n\nOn-chain, today's 1 FUSD donation was confirmed on Polygon at 06:43 UK time, and 31 active ANON Revenue Share NFTs now hold 6,925.30 FUSD in total backing, from 124.91 to 226.68 FUSD each, at the time of writing. Check it on-chain:\nhttps://polygonscan.com/tx/0x331b85c24af7925940b3f651a79711a7893da8f93652d7a6986110a03e96782f\n\nWhich day of the week do you check your favourite collection's page? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid (direct link, not a referral; 17 of 250 minted, 233 left at 100 FUSD at the time of writing): https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
+  },
   {
    "id": "A0SS3bvYQcY",
    "title": "What Sits Behind an ANON Revenue Share NFT?",
@@ -2914,5 +2930,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-18T12:08:42Z"
+ "updated": "2026-12-19T09:05:45Z"
 }
