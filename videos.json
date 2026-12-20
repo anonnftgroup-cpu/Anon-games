@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "xU4S3gcXohA",
+   "title": "Free ANON Sky Defence: Can You Hold Wave 7?",
+   "date": "2026-12-20",
+   "published": "2026-12-20T20:03:30+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/xU4S3gcXohA",
+   "thumb": "https://i.ytimg.com/vi/xU4S3gcXohA/mqdefault.jpg"
+  },
+  {
    "id": "6QR7w4vC5Pk",
    "title": "Free ANON Galaxy Pinball: Can You Double 2,020?",
    "date": "2026-12-20",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/KvOix-ykWxg",
    "thumb": "https://i.ytimg.com/vi/KvOix-ykWxg/mqdefault.jpg"
-  },
-  {
-   "id": "0BPJj9GXtXo",
-   "title": "Do NFT Perks Come With the Token?",
-   "date": "2026-12-19",
-   "published": "2026-12-19T14:23:42+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/0BPJj9GXtXo",
-   "thumb": "https://i.ytimg.com/vi/0BPJj9GXtXo/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-20T17:11:03Z"
+ "updated": "2026-12-20T20:12:29Z"
 }
