@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "s9WMqtUFrU4",
+   "title": "Kung Fu Saga Artifact Guide: Dragonblade of Flames",
+   "date": "2026-12-20",
+   "published": "2026-12-20T12:00:10+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/s9WMqtUFrU4",
+   "thumb": "https://i.ytimg.com/vi/s9WMqtUFrU4/mqdefault.jpg"
+  },
+  {
    "id": "SCtOGekLs1M",
    "title": "What Did 7 Days of NFT Liquidity Boosts Add Up To? 14 to 20 Dec 2026 (Days 127-133)",
    "date": "2026-12-20",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/0UoZcaHFcUA",
    "thumb": "https://i.ytimg.com/vi/0UoZcaHFcUA/mqdefault.jpg"
-  },
-  {
-   "id": "0bws-0JOQLQ",
-   "title": "What Did 7 Days of NFT Liquidity Boosts Change?",
-   "date": "2026-12-19",
-   "published": "2026-12-19T09:00:14+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/0bws-0JOQLQ",
-   "thumb": "https://i.ytimg.com/vi/0bws-0JOQLQ/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-20T11:28:12Z"
+ "updated": "2026-12-20T12:02:26Z"
 }
