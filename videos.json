@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "fEQYHcEP5as",
+   "title": "Can You Learn About NFTs for Free? Beginner Guide to the ANON Arcade Learn Games",
+   "date": "2026-12-23",
+   "published": "2026-12-23T14:27:19+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/fEQYHcEP5as",
+   "thumb": "https://i.ytimg.com/vi/fEQYHcEP5as/mqdefault.jpg"
+  },
+  {
    "id": "4tsjyrEqYLc",
    "title": "Kung Fu Saga Beginner Guide: Why Main Quest EXP Keeps Going Up",
    "date": "2026-12-23",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/7iTfIZbK0xs",
    "thumb": "https://i.ytimg.com/vi/7iTfIZbK0xs/mqdefault.jpg"
-  },
-  {
-   "id": "lnSc87I0CRg",
-   "title": "Can You Spot What Changed on This Polygon NFT Page? Live Before & After",
-   "date": "2026-12-22",
-   "published": "2026-12-22T09:00:06+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/lnSc87I0CRg",
-   "thumb": "https://i.ytimg.com/vi/lnSc87I0CRg/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-23T12:00:11Z"
+ "updated": "2026-12-23T14:31:02Z"
 }
