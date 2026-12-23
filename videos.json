@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "4tsjyrEqYLc",
+   "title": "Kung Fu Saga Beginner Guide: Why Main Quest EXP Keeps Going Up",
+   "date": "2026-12-23",
+   "published": "2026-12-23T11:58:42+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/4tsjyrEqYLc",
+   "thumb": "https://i.ytimg.com/vi/4tsjyrEqYLc/mqdefault.jpg"
+  },
+  {
    "id": "JF2HVKFwFoo",
    "title": "A king for your morning brew? Hooded ANON King mug and ANON Arcade sticker",
    "date": "2026-12-23",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/lnSc87I0CRg",
    "thumb": "https://i.ytimg.com/vi/lnSc87I0CRg/mqdefault.jpg"
-  },
-  {
-   "id": "pbkxS1v5wOs",
-   "title": "Free Pong Style Game: Can You Win a Rally in Paddle Duel?",
-   "date": "2026-12-21",
-   "published": "2026-12-21T20:10:21+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/pbkxS1v5wOs",
-   "thumb": "https://i.ytimg.com/vi/pbkxS1v5wOs/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-23T11:23:26Z"
+ "updated": "2026-12-23T12:00:11Z"
 }
