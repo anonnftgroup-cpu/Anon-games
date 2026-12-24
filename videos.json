@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "1OrJ_GdmCqc",
+   "title": "Free Maze Puzzle Game: Can You Clear Bomb Maze on One Heart?",
+   "date": "2026-12-24",
+   "published": "2026-12-24T20:05:33+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/1OrJ_GdmCqc",
+   "thumb": "https://i.ytimg.com/vi/1OrJ_GdmCqc/mqdefault.jpg"
+  },
+  {
    "id": "lMywfJMl0VA",
    "title": "Free Crossing Arcade Game: How Far Can You Go With All 3 Hearts?",
    "date": "2026-12-24",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/fEQYHcEP5as",
    "thumb": "https://i.ytimg.com/vi/fEQYHcEP5as/mqdefault.jpg"
-  },
-  {
-   "id": "4tsjyrEqYLc",
-   "title": "Kung Fu Saga Beginner Guide: Why Main Quest EXP Keeps Going Up",
-   "date": "2026-12-23",
-   "published": "2026-12-23T11:58:42+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/4tsjyrEqYLc",
-   "thumb": "https://i.ytimg.com/vi/4tsjyrEqYLc/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-24T17:09:58Z"
+ "updated": "2026-12-24T20:06:25Z"
 }
