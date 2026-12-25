@@ -2,9 +2,25 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 182,
- "days": 112,
+ "count": 183,
+ "days": 113,
  "videos": [
+  {
+   "id": "K63txDCl0lo",
+   "title": "Which ANON Collection Got the Christmas Day Liquidity Boost?",
+   "published": "2026-12-25T11:20:36+00:00",
+   "short": true,
+   "day": 138,
+   "boost_date": "2026-12-25",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": null,
+   "amount_usd": null,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/K63txDCl0lo",
+   "thumb": "https://i.ytimg.com/vi/K63txDCl0lo/mqdefault.jpg",
+   "summary": "Which ANON collection got the Christmas Day Liquidity Boost? Today's Friday spotlight is ANON Revenue Share NFTs on Liquid NFTs (Polygon).\nBefore today's boost, the collection page showed Liquidity of $7,439.01 USD (6,930.3009 FUSD), with 40 minted. The Christmas Day Liquidity Boost was 1 FUSD. A green \"Liquidity donated successfully!\" banner appeared. The wallet keypad, approve, Face ID and sign screens are hidden for privacy.\nOn-chain, Polygon confirmed the 1 FUSD donation on Friday 25 December 2026 at 10:38 UK time (GMT) in block 99,659,712 (Day 138 of 365). Reading the collection contract, Liquidity moved from 6,930.3009 FUSD ($7,439.012) to 6,931.3009 FUSD ($7,440.085, shown rounded as…",
+   "description": "Which ANON collection got the Christmas Day Liquidity Boost? Today's Friday spotlight is ANON Revenue Share NFTs on Liquid NFTs (Polygon).\n\nBefore today's boost, the collection page showed Liquidity of $7,439.01 USD (6,930.3009 FUSD), with 40 minted. The Christmas Day Liquidity Boost was 1 FUSD. A green \"Liquidity donated successfully!\" banner appeared. The wallet keypad, approve, Face ID and sign screens are hidden for privacy.\n\nOn-chain, Polygon confirmed the 1 FUSD donation on Friday 25 December 2026 at 10:38 UK time (GMT) in block 99,659,712 (Day 138 of 365). Reading the collection contract, Liquidity moved from 6,930.3009 FUSD ($7,439.012) to 6,931.3009 FUSD ($7,440.085, shown rounded as $7,440.09), up $1.073 ($1.07 rounded) at the time of writing. That brings the ANON Proof of Work running total to $5,366.03 across 138 consecutive days.\n\nCheck the exact transaction on-chain:\nhttps://polygonscan.com/tx/0x9413711894085a83b483f6606f44f6c396b66ff1a76a035b5ede0fc03fedcf5d\n\nWhich collection should we spotlight next? Tell us in the comments below.\n\nEvery daily boost, dated and logged: https://anonnfts.com/proof-of-work\nHow to check NFT backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games in the ANON Arcade: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nContact: anonnfts@outlook.com\nNot financial advice.\n\nMint Ghost Dead Hand Aces by BESC on Liquid (direct link, not a referral): https://liquidnfts.finance/besc/collection/0xb927989D738538Cb606CC0723cBC32C1e333f787/mint"
+  },
   {
    "id": "HXAJFkxils8",
    "title": "How Do You Add Liquidity to an NFT? 3 Simple Steps",
@@ -3028,5 +3044,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-24T09:03:31Z"
+ "updated": "2026-12-25T11:21:43Z"
 }
