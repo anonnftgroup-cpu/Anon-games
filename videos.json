@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "f5xKMev3FyI",
+   "title": "How to Spot an NFT Rug Pull: Beginner Warning Signs to Check On-Chain",
+   "date": "2026-12-25",
+   "published": "2026-12-25T14:30:13+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/f5xKMev3FyI",
+   "thumb": "https://i.ytimg.com/vi/f5xKMev3FyI/mqdefault.jpg"
+  },
+  {
    "id": "PwEW-XOK9iM",
    "title": "Kung Fu Saga Free to Play Beginner Guide: Level 69 to 76 With VIP 0",
    "date": "2026-12-25",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/U1G7050d6_A",
    "thumb": "https://i.ytimg.com/vi/U1G7050d6_A/mqdefault.jpg"
-  },
-  {
-   "id": "HXAJFkxils8",
-   "title": "How Do You Add Liquidity to an NFT? 3 Simple Steps",
-   "date": "2026-12-24",
-   "published": "2026-12-24T09:02:15+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/HXAJFkxils8",
-   "thumb": "https://i.ytimg.com/vi/HXAJFkxils8/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-25T11:38:44Z"
+ "updated": "2026-12-25T14:41:51Z"
 }
