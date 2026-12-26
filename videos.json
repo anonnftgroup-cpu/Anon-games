@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "d994GMKwEzU",
+   "title": "Kung Fu Saga Beginner Guide: How to Unlock the Dragonblade of Flames Artifact",
+   "date": "2026-12-26",
+   "published": "2026-12-26T12:09:00+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/d994GMKwEzU",
+   "thumb": "https://i.ytimg.com/vi/d994GMKwEzU/mqdefault.jpg"
+  },
+  {
    "id": "2fBO3a1Fjx0",
    "title": "What Did This Week of NFT Liquidity Boosts Add Up To?",
    "date": "2026-12-26",
@@ -64,15 +73,6 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/fNjSTOt5yfo",
    "thumb": "https://i.ytimg.com/vi/fNjSTOt5yfo/mqdefault.jpg"
-  },
-  {
-   "id": "1OrJ_GdmCqc",
-   "title": "Free Maze Puzzle Game: Can You Clear Bomb Maze on One Heart?",
-   "date": "2026-12-24",
-   "published": "2026-12-24T20:05:33+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/1OrJ_GdmCqc",
-   "thumb": "https://i.ytimg.com/vi/1OrJ_GdmCqc/mqdefault.jpg"
   }
  ],
  "updated": "2026-12-26T09:52:01Z"
