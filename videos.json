@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "abcYLNrVcQ8",
+   "title": "Free Maze Arcade Game: Can You Beat 3,010 Points in Lantern Maze?",
+   "date": "2026-12-26",
+   "published": "2026-12-26T17:03:23+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/abcYLNrVcQ8",
+   "thumb": "https://i.ytimg.com/vi/abcYLNrVcQ8/mqdefault.jpg"
+  },
+  {
    "id": "DUiqgiota10",
    "title": "NFT Roadmap or Track Record? Beginner Guide to Checking Proof of Work",
    "date": "2026-12-26",
@@ -15,7 +24,7 @@
    "id": "d994GMKwEzU",
    "title": "Kung Fu Saga Beginner Guide: How to Unlock the Dragonblade of Flames Artifact",
    "date": "2026-12-26",
-   "published": "2026-12-26T12:09:00+00:00",
+   "published": "2026-12-26T12:07:24+00:00",
    "short": true,
    "url": "https://www.youtube.com/shorts/d994GMKwEzU",
    "thumb": "https://i.ytimg.com/vi/d994GMKwEzU/mqdefault.jpg"
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/PwEW-XOK9iM",
    "thumb": "https://i.ytimg.com/vi/PwEW-XOK9iM/mqdefault.jpg"
-  },
-  {
-   "id": "K63txDCl0lo",
-   "title": "Which ANON Collection Got the Christmas Day Liquidity Boost?",
-   "date": "2026-12-25",
-   "published": "2026-12-25T11:20:36+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/K63txDCl0lo",
-   "thumb": "https://i.ytimg.com/vi/K63txDCl0lo/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-26T14:20:45Z"
+ "updated": "2026-12-26T17:03:23Z"
 }
