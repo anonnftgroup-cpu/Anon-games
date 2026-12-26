@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "2fBO3a1Fjx0",
+   "title": "What Did This Week of NFT Liquidity Boosts Add Up To?",
+   "date": "2026-12-26",
+   "published": "2026-12-26T09:51:09+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/2fBO3a1Fjx0",
+   "thumb": "https://i.ytimg.com/vi/2fBO3a1Fjx0/mqdefault.jpg"
+  },
+  {
    "id": "dM2BT3HBewE",
    "title": "Free Balloon Pop Game: Can You Beat 855 Points on One Heart?",
    "date": "2026-12-25",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/1OrJ_GdmCqc",
    "thumb": "https://i.ytimg.com/vi/1OrJ_GdmCqc/mqdefault.jpg"
-  },
-  {
-   "id": "lMywfJMl0VA",
-   "title": "Free Crossing Arcade Game: How Far Can You Go With All 3 Hearts?",
-   "date": "2026-12-24",
-   "published": "2026-12-24T17:09:13+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/lMywfJMl0VA",
-   "thumb": "https://i.ytimg.com/vi/lMywfJMl0VA/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-25T20:05:08Z"
+ "updated": "2026-12-26T09:52:01Z"
 }
