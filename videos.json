@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "27ZgSHPNvu8",
+   "title": "Free Paddle Arcade Game: Can You Win the Next Rally in Paddle Duel?",
+   "date": "2026-12-28",
+   "published": "2026-12-28T20:11:09+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/27ZgSHPNvu8",
+   "thumb": "https://i.ytimg.com/vi/27ZgSHPNvu8/mqdefault.jpg"
+  },
+  {
    "id": "Cnmg9fHqePY",
    "title": "Free Jigsaw Puzzle Game: Can You Place All 12 Pieces in 24 Seconds?",
    "date": "2026-12-28",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/1gxl0RULjJc",
    "thumb": "https://i.ytimg.com/vi/1gxl0RULjJc/mqdefault.jpg"
-  },
-  {
-   "id": "9JIiNz9J7Mw",
-   "title": "Kung Fu Saga Beginner Tips: Which Quest Should You Do First?",
-   "date": "2026-12-27",
-   "published": "2026-12-27T12:03:58+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/9JIiNz9J7Mw",
-   "thumb": "https://i.ytimg.com/vi/9JIiNz9J7Mw/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-28T17:23:40Z"
+ "updated": "2026-12-28T20:12:21Z"
 }
