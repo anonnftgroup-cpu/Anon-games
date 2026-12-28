@@ -2,9 +2,26 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 186,
- "days": 115,
+ "count": 187,
+ "days": 116,
  "videos": [
+  {
+   "id": "njfYty911pE",
+   "title": "Did Today's NFT Liquidity Boost Go Through? Monday On-Chain Proof",
+   "published": "2026-12-28T11:30:27+00:00",
+   "short": true,
+   "day": 141,
+   "boost_date": "2026-12-28",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$1.07",
+   "amount_usd": 1.07,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/njfYty911pE",
+   "thumb": "https://i.ytimg.com/vi/njfYty911pE/mqdefault.jpg",
+   "summary": "Did today's NFT Liquidity Boost go through?\nDay 141 of 365: this Monday's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). The green \"Liquidity donated successfully!\" banner appeared, and straight after it, before the page refreshed, Liquidity still showed $7,442.23 USD. The refreshed page then showed Liquidity of $7,443.31 USD. The wallet, approve, Face ID and sign screens are hidden for privacy.\nOn-chain, Polygon confirmed the 1 FUSD donation on Monday 28 December 2026 at 11:13 UK time (GMT) in block 99,833,931. Reading the collection contract, Liquidity moved from 6,933.3008708 FUSD ($7,442.232, shown rounded as $7,442.23) to 6,934.3008708 FUSD…",
+   "description": "Did today's NFT Liquidity Boost go through? Here is the on-chain proof for Monday 28 December 2026.\n\nDay 141 of 365: this Monday's Liquidity Boost put 1 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon). The green \"Liquidity donated successfully!\" banner appeared, and straight after it, before the page refreshed, Liquidity still showed $7,442.23 USD. The refreshed page then showed Liquidity of $7,443.31 USD. The wallet, approve, Face ID and sign screens are hidden for privacy.\n\nOn-chain, Polygon confirmed the 1 FUSD donation on Monday 28 December 2026 at 11:13 UK time (GMT) in block 99,833,931. Reading the collection contract, Liquidity moved from 6,933.3008708 FUSD ($7,442.232, shown rounded as $7,442.23) to 6,934.3008708 FUSD ($7,443.305, shown rounded as $7,443.31), up $1.073 ($1.07 rounded) at the time of writing. On-chain, 31 ANON Revenue Share NFTs now hold 6,934.30 FUSD in total, from 125.20 to 226.97 FUSD each. That brings the ANON Proof of Work running total to $5,369.24 across 141 consecutive days.\n\nCheck the exact transaction on-chain:\nhttps://polygonscan.com/tx/0x55853ae81c31e435fa0f0904aa801764d7ba09714d76f7b043ccbcd71aaa6990\n\nCheck the backing, then mint: https://anonnfts.com/collection-explorer\n\nDid you think it would go through first time? Tell us in the comments below.\n\nEvery daily boost, dated and logged: https://anonnfts.com/proof-of-work\nHow to check NFT backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games in the ANON Arcade: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nContact: anonnfts@outlook.com\nNot financial advice.\n\nMint an Anon Ape on Liquid (direct link, not a referral): https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint",
+   "locked": true
+  },
   {
    "id": "XAnQ81LQJUU",
    "title": "What Did 7 Days of NFT Liquidity Boosts Add Up To? 21 to 27 Dec 2026 (Days 134-140)",
@@ -3094,5 +3111,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-27T11:52:44Z"
+ "updated": "2026-12-28T11:36:12Z"
 }
