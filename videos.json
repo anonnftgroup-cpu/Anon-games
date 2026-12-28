@@ -3,10 +3,19 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "cBp0gO-2ju4",
+   "title": "What Is an NFT Wallet? Beginner Guide: It Holds the Keys, Not the Artwork",
+   "date": "2026-12-28",
+   "published": "2026-12-28T14:36:33+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/cBp0gO-2ju4",
+   "thumb": "https://i.ytimg.com/vi/cBp0gO-2ju4/mqdefault.jpg"
+  },
+  {
    "id": "V4VL26nb58o",
    "title": "Kung Fu Saga Beginner Guide: Is the Enhanced Gear Level Shared by All Gears?",
    "date": "2026-12-28",
-   "published": "2026-12-28T12:04:25+00:00",
+   "published": "2026-12-28T12:03:15+00:00",
    "short": true,
    "url": "https://www.youtube.com/shorts/V4VL26nb58o",
    "thumb": "https://i.ytimg.com/vi/V4VL26nb58o/mqdefault.jpg"
@@ -64,25 +73,7 @@
    "short": false,
    "url": "https://www.youtube.com/watch?v=XAnQ81LQJUU",
    "thumb": "https://i.ytimg.com/vi/XAnQ81LQJUU/mqdefault.jpg"
-  },
-  {
-   "id": "wDeMJV5b72A",
-   "title": "Did 1 FUSD Really Land Today? A Sunday On-Chain Check",
-   "date": "2026-12-27",
-   "published": "2026-12-27T11:32:14+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/wDeMJV5b72A",
-   "thumb": "https://i.ytimg.com/vi/wDeMJV5b72A/mqdefault.jpg"
-  },
-  {
-   "id": "6kBpaOis0s8",
-   "title": "Writing down 2027? Hooded ANON King journal and ANON Crest notebook",
-   "date": "2026-12-27",
-   "published": "2026-12-27T11:18:28+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/6kBpaOis0s8",
-   "thumb": "https://i.ytimg.com/vi/6kBpaOis0s8/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-28T12:04:25+00:00"
+ "updated": "2026-12-28T14:39:14Z"
 }
