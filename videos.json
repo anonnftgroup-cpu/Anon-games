@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "V4VL26nb58o",
+   "title": "Kung Fu Saga Beginner Guide: Is the Enhanced Gear Level Shared by All Gears?",
+   "date": "2026-12-28",
+   "published": "2026-12-28T12:04:25+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/V4VL26nb58o",
+   "thumb": "https://i.ytimg.com/vi/V4VL26nb58o/mqdefault.jpg"
+  },
+  {
    "id": "njfYty911pE",
    "title": "Did Today's NFT Liquidity Boost Go Through? Monday On-Chain Proof",
    "date": "2026-12-28",
@@ -75,5 +84,5 @@
    "thumb": "https://i.ytimg.com/vi/6kBpaOis0s8/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-28T11:36:12Z"
+ "updated": "2026-12-28T12:04:25+00:00"
 }
