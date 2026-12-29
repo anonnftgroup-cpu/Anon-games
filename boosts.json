@@ -2,9 +2,26 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 187,
- "days": 116,
+ "count": 188,
+ "days": 117,
  "videos": [
+  {
+   "id": "pRpyNZVywio",
+   "title": "NFT Liquidity Before and After: Can You Spot What Changed?",
+   "published": "2026-12-29T09:43:38+00:00",
+   "short": true,
+   "day": 142,
+   "boost_date": "2026-12-29",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$0.54",
+   "amount_usd": 0.54,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/pRpyNZVywio",
+   "thumb": "https://i.ytimg.com/vi/pRpyNZVywio/mqdefault.jpg",
+   "summary": "NFT liquidity before and after a 0.5 FUSD Liquidity Boost: can you spot which number changed on this Polygon NFT collection page?\nDay 142 of 365: on Tuesday 29 December 2026, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, the page showed Liquidity of $7,443.31 USD (6,934.3009 FUSD). After the green \"Liquidity donated successfully!\" banner, the page still showed $7,443.31 USD until it refreshed to $7,443.84 USD. Wallet approval, signing and Face ID screens are excluded for privacy.\nPolygon confirmed the transaction at 09:34 UK time (GMT) in block 99,887,556. The collection contract moved from 6,934.3008708 FUSD ($7,443.305, shown…",
+   "description": "NFT liquidity before and after a 0.5 FUSD Liquidity Boost: can you spot which number changed on this Polygon NFT collection page?\n\nDay 142 of 365: on Tuesday 29 December 2026, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, the page showed Liquidity of $7,443.31 USD (6,934.3009 FUSD). After the green \"Liquidity donated successfully!\" banner, the page still showed $7,443.31 USD until it refreshed to $7,443.84 USD. Wallet approval, signing and Face ID screens are excluded for privacy.\n\nPolygon confirmed the transaction at 09:34 UK time (GMT) in block 99,887,556. The collection contract moved from 6,934.3008708 FUSD ($7,443.305, shown rounded as $7,443.31) to 6,934.8008708 FUSD ($7,443.842, shown rounded as $7,443.84), an increase of $0.537 ($0.54 rounded) at the time of writing. This brings the ANON Proof of Work running total to $5,369.78 across 142 consecutive days. Liquidity backing and daily contributions are separate from the NFT's resale price.\n\nCheck the exact transaction on-chain:\nhttps://polygonscan.com/tx/0x30f938a4f027d451884966fc9f5ae94715f876573a52c06efce7ee1017198c83\n\nCheck the backing, then mint: https://anonnfts.com/collection-explorer\n\nDid you spot the changed figure straight away? Tell us in the comments below.\n\nEvery daily boost, dated and logged: https://anonnfts.com/proof-of-work\nHow to check NFT backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games in the ANON Arcade: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nContact: anonnfts@outlook.com\nNot financial advice.\n\nMint a Grumpy Cat on Liquid (direct link, not a referral): https://liquidnfts.finance/polygon/collection/0xc12527361B9561198514b9bA4b1EBe3c0f968c60/mint",
+   "locked": true
+  },
   {
    "id": "njfYty911pE",
    "title": "Did Today's NFT Liquidity Boost Go Through? Monday On-Chain Proof",
@@ -3111,5 +3128,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-28T11:36:12Z"
+ "updated": "2026-12-29T09:48:31Z"
 }
