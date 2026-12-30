@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "MfQV175ndZk",
+   "title": "Kung Fu Saga Beginner Guide: What Does the Forge Proficiency Bar Do?",
+   "date": "2026-12-30",
+   "published": "2026-12-30T12:04:23+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/MfQV175ndZk",
+   "thumb": "https://i.ytimg.com/vi/MfQV175ndZk/mqdefault.jpg"
+  },
+  {
    "id": "fJdWsHG1tlI",
    "title": "Is NFT Liquidity the Same as Floor Price? Beginner Example",
    "date": "2026-12-30",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/27ZgSHPNvu8",
    "thumb": "https://i.ytimg.com/vi/27ZgSHPNvu8/mqdefault.jpg"
-  },
-  {
-   "id": "Cnmg9fHqePY",
-   "title": "Free Jigsaw Puzzle Game: Can You Place All 12 Pieces in 24 Seconds?",
-   "date": "2026-12-28",
-   "published": "2026-12-28T17:10:56+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/Cnmg9fHqePY",
-   "thumb": "https://i.ytimg.com/vi/Cnmg9fHqePY/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-30T09:55:00Z"
+ "updated": "2026-12-30T12:05:08Z"
 }
