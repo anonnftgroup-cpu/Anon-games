@@ -2,9 +2,26 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 188,
- "days": 117,
+ "count": 189,
+ "days": 118,
  "videos": [
+  {
+   "id": "fJdWsHG1tlI",
+   "title": "Is NFT Liquidity the Same as Floor Price? Beginner Example",
+   "published": "2026-12-30T09:52:45+00:00",
+   "short": true,
+   "day": 143,
+   "boost_date": "2026-12-30",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$0.54",
+   "amount_usd": 0.54,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/fJdWsHG1tlI",
+   "thumb": "https://i.ytimg.com/vi/fJdWsHG1tlI/mqdefault.jpg",
+   "summary": "Here's the difference, using today's Polygon NFT collection page as a beginner example.\nDay 143 of 365: on Wednesday 30 December 2026, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, the page showed Liquidity of $7,443.84 USD (6,934.8009 FUSD). After the green \"Liquidity donated successfully!\" banner, it refreshed to $7,444.38 USD. Wallet approval, signing and Face ID screens are excluded for privacy.\nPolygon confirmed the transaction at 09:41 UK time (GMT) in block 99,945,437. The collection contract moved from 6,934.8008708 FUSD ($7,443.842, shown rounded as $7,443.84) to 6,935.3008708 FUSD ($7,444.379, shown rounded as $7,444.38)…",
+   "description": "Is NFT liquidity the same as floor price? Here's the difference, using today's Polygon NFT collection page as a beginner example.\n\nDay 143 of 365: on Wednesday 30 December 2026, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, the page showed Liquidity of $7,443.84 USD (6,934.8009 FUSD). After the green \"Liquidity donated successfully!\" banner, it refreshed to $7,444.38 USD. The Floor price showed $250.79 USD both before and after the boost. Wallet approval, signing and Face ID screens are excluded for privacy.\n\nPolygon confirmed the transaction at 09:41 UK time (GMT) in block 99,945,437. The collection contract moved from 6,934.8008708 FUSD ($7,443.842, shown rounded as $7,443.84) to 6,935.3008708 FUSD ($7,444.379, shown rounded as $7,444.38), an increase of $0.537 ($0.54 rounded) at the time of writing. This brings the ANON Proof of Work running total to $5,370.32 across 143 consecutive days. Liquidity is the backing held by the collection. The floor price relates to selling NFTs, so read these as two separate figures.\n\nCheck the exact transaction on-chain:\nhttps://polygonscan.com/tx/0x472b2d4cfa7aa67172c29239b6f7f6e072d87229d632c6e35181f9810470faf6\n\nCheck the backing, then mint: https://anonnfts.com/collection-explorer\n\nDid you know these were two different numbers? Which NFT term should we explain next?\n\nEvery daily boost, dated and logged: https://anonnfts.com/proof-of-work\nHow to check NFT backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games in the ANON Arcade: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nContact: anonnfts@outlook.com\nNot financial advice.\n\nMint a Vengeance name on Liquid (direct link, not a referral): https://liquidnfts.finance/polygon/collection/0x55Ad83e37bb61AE56AA5E8bb5f174B995C04d7b2/mint",
+   "locked": true
+  },
   {
    "id": "pRpyNZVywio",
    "title": "NFT Liquidity Before and After: Can You Spot What Changed?",
@@ -3128,5 +3145,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-29T09:48:31Z"
+ "updated": "2026-12-30T09:55:00Z"
 }
