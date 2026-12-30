@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "xu1q_wkeABw",
+   "title": "Where Does Your NFT Mint Money Go? Beginner Guide to Fees, Creator and Backing",
+   "date": "2026-12-30",
+   "published": "2026-12-30T14:27:15+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/xu1q_wkeABw",
+   "thumb": "https://i.ytimg.com/vi/xu1q_wkeABw/mqdefault.jpg"
+  },
+  {
    "id": "MfQV175ndZk",
    "title": "Kung Fu Saga Beginner Guide: What Does the Forge Proficiency Bar Do?",
    "date": "2026-12-30",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/pRpyNZVywio",
    "thumb": "https://i.ytimg.com/vi/pRpyNZVywio/mqdefault.jpg"
-  },
-  {
-   "id": "27ZgSHPNvu8",
-   "title": "Free Paddle Arcade Game: Can You Win the Next Rally in Paddle Duel?",
-   "date": "2026-12-28",
-   "published": "2026-12-28T20:11:09+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/27ZgSHPNvu8",
-   "thumb": "https://i.ytimg.com/vi/27ZgSHPNvu8/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-30T12:05:08Z"
+ "updated": "2026-12-30T14:28:32Z"
 }
