@@ -3,10 +3,19 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "noc7RsPbagk",
+   "title": "How Do You Redeem a Liquidity-Backed NFT? Beginner Guide to Burning and Fees",
+   "date": "2026-12-31",
+   "published": "2026-12-31T14:28:45+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/noc7RsPbagk",
+   "thumb": "https://i.ytimg.com/vi/noc7RsPbagk/mqdefault.jpg"
+  },
+  {
    "id": "xA_5uS9PlaU",
    "title": "Kung Fu Saga Beginner Guide: Does Fully Enhanced Mean the Highest Cap?",
    "date": "2026-12-31",
-   "published": "2026-12-31T12:06:40+00:00",
+   "published": "2026-12-31T12:05:31+00:00",
    "short": true,
    "url": "https://www.youtube.com/shorts/xA_5uS9PlaU",
    "thumb": "https://i.ytimg.com/vi/xA_5uS9PlaU/mqdefault.jpg"
@@ -64,25 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/fJdWsHG1tlI",
    "thumb": "https://i.ytimg.com/vi/fJdWsHG1tlI/mqdefault.jpg"
-  },
-  {
-   "id": "XN6VtIqMvVc",
-   "title": "Free Sudoku Online for Beginners: Can You Finish This Easy Grid Faster?",
-   "date": "2026-12-29",
-   "published": "2026-12-29T20:06:39+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/XN6VtIqMvVc",
-   "thumb": "https://i.ytimg.com/vi/XN6VtIqMvVc/mqdefault.jpg"
-  },
-  {
-   "id": "cwi_Ysy_mLI",
-   "title": "Free Hearts Card Game Online: Can You Avoid the Queen of Spades?",
-   "date": "2026-12-29",
-   "published": "2026-12-29T17:04:05+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/cwi_Ysy_mLI",
-   "thumb": "https://i.ytimg.com/vi/cwi_Ysy_mLI/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-31T09:04:09Z"
+ "updated": "2026-12-31T14:29:53Z"
 }
