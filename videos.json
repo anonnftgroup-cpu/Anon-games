@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "o4kG7SW3yow",
+   "title": "Free Maze Puzzle Game: Can You Clear More of Bomb Maze on One Heart?",
+   "date": "2026-12-31",
+   "published": "2026-12-31T20:10:27+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/o4kG7SW3yow",
+   "thumb": "https://i.ytimg.com/vi/o4kG7SW3yow/mqdefault.jpg"
+  },
+  {
    "id": "QGRKzuDk2fk",
    "title": "Free Crossing Arcade Game: Can You Keep All 3 Hearts Past 490?",
    "date": "2026-12-31",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/xu1q_wkeABw",
    "thumb": "https://i.ytimg.com/vi/xu1q_wkeABw/mqdefault.jpg"
-  },
-  {
-   "id": "MfQV175ndZk",
-   "title": "Kung Fu Saga Beginner Guide: What Does the Forge Proficiency Bar Do?",
-   "date": "2026-12-30",
-   "published": "2026-12-30T12:04:23+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/MfQV175ndZk",
-   "thumb": "https://i.ytimg.com/vi/MfQV175ndZk/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-31T17:12:42Z"
+ "updated": "2026-12-31T20:11:34Z"
 }
