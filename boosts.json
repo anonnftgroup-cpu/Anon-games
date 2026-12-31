@@ -2,9 +2,26 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 189,
- "days": 118,
+ "count": 190,
+ "days": 119,
  "videos": [
+  {
+   "id": "MssIeQb0xFo",
+   "title": "How to Check NFT Liquidity in 3 Simple Steps | Beginner Guide",
+   "published": "2026-12-31T09:02:54+00:00",
+   "short": true,
+   "day": 144,
+   "boost_date": "2026-12-31",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$0.54",
+   "amount_usd": 0.54,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/MssIeQb0xFo",
+   "thumb": "https://i.ytimg.com/vi/MssIeQb0xFo/mqdefault.jpg",
+   "summary": "How do you check NFT liquidity when a Liquidity Boost goes through? Here's a beginner guide in three simple steps: note the collection's liquidity, enter the amount, and look for the success message, then check the result on-chain.\nDay 144 of 365: on Thursday 31 December 2026, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, the page showed Liquidity of $7,444.38 USD (6,935.3009 FUSD). The recording then showed the green \"Liquidity donated successfully!\" banner. When the recording ended, the page was still displaying $7,444.38 USD. Wallet approval, signing and Face ID screens are excluded for privacy.\nPolygon confirmed the transaction…",
+   "description": "How do you check NFT liquidity when a Liquidity Boost goes through? Here's a beginner guide in three simple steps: note the collection's liquidity, enter the amount, and look for the success message, then check the result on-chain.\n\nDay 144 of 365: on Thursday 31 December 2026, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Liquid NFTs (Polygon). Before the boost, the page showed Liquidity of $7,444.38 USD (6,935.3009 FUSD). The recording then showed the green \"Liquidity donated successfully!\" banner. When the recording ended, the page was still displaying $7,444.38 USD. Wallet approval, signing and Face ID screens are excluded for privacy.\n\nPolygon confirmed the transaction at 06:55 UK time (GMT) in block 99,996,405. On-chain, the collection moved from 6,935.3008708 FUSD ($7,444.38) to 6,935.8008708 FUSD ($7,444.92), an increase of $0.54 rounded, at the time of writing. This brings the ANON Proof of Work running total to $5,370.86 across 144 consecutive days. Liquidity is the backing held by the collection and is separate from the NFT floor price or resale price.\n\nCheck the exact transaction on-chain:\nhttps://polygonscan.com/tx/0x793fce2f486ebb03959845d9767b33b64833ce94243c66e22a6491ef433eb8c6\n\nCheck the backing, then mint: https://anonnfts.com/collection-explorer\nNFT Liquidity for Beginners in 3 Steps: https://youtu.be/vHfcRm8dk5g\n\nWhich guide would you like us to cover next?\n\nEvery daily boost, dated and logged: https://anonnfts.com/proof-of-work\nHow to check NFT backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games in the ANON Arcade: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nContact: anonnfts@outlook.com\nNot financial advice.\n\nMint an ANON Revenue Share NFT on Liquid (direct link, not a referral): https://liquidnfts.finance/polygon/collection/0xF220a2b73d9549BaEE2655Cf5707cCCC35212144/mint",
+   "locked": true
+  },
   {
    "id": "fJdWsHG1tlI",
    "title": "Is NFT Liquidity the Same as Floor Price? Beginner Example",
@@ -3145,5 +3162,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-30T09:55:00Z"
+ "updated": "2026-12-31T09:04:11Z"
 }
