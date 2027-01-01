@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "dNeWOE9y6-s",
+   "title": "NFT Art Spotlight: Which Collection Started Our 2027?",
+   "date": "2027-01-01",
+   "published": "2027-01-01T09:32:55+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/dNeWOE9y6-s",
+   "thumb": "https://i.ytimg.com/vi/dNeWOE9y6-s/mqdefault.jpg"
+  },
+  {
    "id": "o4kG7SW3yow",
    "title": "Free Maze Puzzle Game: Can You Clear More of Bomb Maze on One Heart?",
    "date": "2026-12-31",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/FwHAEMJpRLU",
    "thumb": "https://i.ytimg.com/vi/FwHAEMJpRLU/mqdefault.jpg"
-  },
-  {
-   "id": "xu1q_wkeABw",
-   "title": "Where Does Your NFT Mint Money Go? Beginner Guide to Fees, Creator and Backing",
-   "date": "2026-12-30",
-   "published": "2026-12-30T14:27:15+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/xu1q_wkeABw",
-   "thumb": "https://i.ytimg.com/vi/xu1q_wkeABw/mqdefault.jpg"
   }
  ],
- "updated": "2026-12-31T20:11:34Z"
+ "updated": "2027-01-01T09:34:11Z"
 }

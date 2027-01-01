@@ -2,9 +2,26 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 190,
- "days": 119,
+ "count": 191,
+ "days": 120,
  "videos": [
+  {
+   "id": "dNeWOE9y6-s",
+   "title": "NFT Art Spotlight: Which Collection Started Our 2027?",
+   "published": "2027-01-01T09:32:55+00:00",
+   "short": true,
+   "day": 145,
+   "boost_date": "2027-01-01",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$0.54",
+   "amount_usd": 0.54,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/dNeWOE9y6-s",
+   "thumb": "https://i.ytimg.com/vi/dNeWOE9y6-s/mqdefault.jpg",
+   "summary": "Have you met the first ANON NFT collection? This Friday collection spotlight looks at ANON Revenue Share NFTs on Liquid NFTs (Polygon), where our NFT story began, with artwork of a crowned figure in a glowing forest.\nDay 145 of 365: on Friday 1 January 2027, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Polygon. The recording shows the green \"Liquidity donated successfully!\" banner. The collection's Liquidity page figure changed from $7,444.92 USD before the Liquidity Boost to $7,445.45 USD afterwards. Wallet approval, signing and Face ID screens are excluded for privacy.\nPolygon confirmed the transaction at 06:03 UK time (GMT) in block 100,051,925. The exact on-chain…",
+   "description": "Have you met the first ANON NFT collection? This Friday collection spotlight looks at ANON Revenue Share NFTs on Liquid NFTs (Polygon), where our NFT story began, with artwork of a crowned figure in a glowing forest.\n\nDay 145 of 365: on Friday 1 January 2027, a 0.5 FUSD Liquidity Boost went into ANON Revenue Share NFTs on Polygon. The recording shows the green \"Liquidity donated successfully!\" banner. The collection's Liquidity page figure changed from $7,444.92 USD before the Liquidity Boost to $7,445.45 USD afterwards. The floor price was $250.79 USD. Wallet approval, signing and Face ID screens are excluded for privacy.\n\nPolygon confirmed the transaction at 06:03 UK time (GMT) in block 100,051,925. The exact on-chain increase was $0.5367, recorded as $0.54. The two page figures differ by $0.53 because each is rounded to the nearest cent. This brings the ANON Proof of Work running total to $5,371.40 across 145 consecutive days, at the time of writing. Liquidity is the backing held by the collection and is separate from the NFT floor price or resale price.\n\nCheck the exact transaction on-chain:\nhttps://polygonscan.com/tx/0x019b7fdda9e2fcead949ef869a79dcf1a129572af1d6d491e65a86dc8dcdb9d3\n\nCheck the backing, then mint: https://anonnfts.com/collection-explorer\nNFT Liquidity for Beginners in 3 Steps: https://youtu.be/vHfcRm8dk5g\n\nWhat kind of NFT art would you like to see next?\n\nEvery daily boost, dated and logged: https://anonnfts.com/proof-of-work\nHow to check NFT backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games in the ANON Arcade: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nContact: anonnfts@outlook.com\nNot financial advice.\n\nMint an ANON Revenue Share NFT on Liquid (direct link, not a referral): https://liquidnfts.finance/polygon/collection/0xF220a2b73d9549BaEE2655Cf5707cCCC35212144/mint",
+   "locked": true
+  },
   {
    "id": "MssIeQb0xFo",
    "title": "How to Check NFT Liquidity in 3 Simple Steps | Beginner Guide",
@@ -3162,5 +3179,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2026-12-31T09:04:11Z"
+ "updated": "2027-01-01T09:34:11Z"
 }
