@@ -3,6 +3,15 @@
  "subscribe": "https://www.youtube.com/@AnonNft?sub_confirmation=1",
  "videos": [
   {
+   "id": "A6qPggc027o",
+   "title": "Kung Fu Saga Beginner Guide: What Does the Power Pop-Up Mean After Enhancing?",
+   "date": "2027-01-02",
+   "published": "2027-01-02T11:57:07+00:00",
+   "short": true,
+   "url": "https://www.youtube.com/shorts/A6qPggc027o",
+   "thumb": "https://i.ytimg.com/vi/A6qPggc027o/mqdefault.jpg"
+  },
+  {
    "id": "UJtr-trE8ks",
    "title": "NFT Liquidity Boosts: What Happened Over the Last 7 Days?",
    "date": "2027-01-02",
@@ -64,16 +73,7 @@
    "short": true,
    "url": "https://www.youtube.com/shorts/noc7RsPbagk",
    "thumb": "https://i.ytimg.com/vi/noc7RsPbagk/mqdefault.jpg"
-  },
-  {
-   "id": "xA_5uS9PlaU",
-   "title": "Kung Fu Saga Beginner Guide: Does Fully Enhanced Mean the Highest Cap?",
-   "date": "2026-12-31",
-   "published": "2026-12-31T12:05:31+00:00",
-   "short": true,
-   "url": "https://www.youtube.com/shorts/xA_5uS9PlaU",
-   "thumb": "https://i.ytimg.com/vi/xA_5uS9PlaU/mqdefault.jpg"
   }
  ],
- "updated": "2027-01-02T09:33:47Z"
+ "updated": "2027-01-02T11:58:07Z"
 }
