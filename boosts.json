@@ -2,9 +2,26 @@
  "channel": "https://www.youtube.com/@AnonNft",
  "start": "2026-08-10",
  "activity": "https://liquidnfts.finance/activities",
- "count": 191,
- "days": 120,
+ "count": 192,
+ "days": 121,
  "videos": [
+  {
+   "id": "UJtr-trE8ks",
+   "title": "NFT Liquidity Boosts: What Happened Over the Last 7 Days?",
+   "published": "2027-01-02T09:32:35+00:00",
+   "short": true,
+   "day": 146,
+   "boost_date": "2027-01-02",
+   "collection": "ANON Revenue Share NFTs",
+   "amount": "$0.54",
+   "amount_usd": 0.54,
+   "amount_fusd": null,
+   "url": "https://www.youtube.com/shorts/UJtr-trE8ks",
+   "thumb": "https://i.ytimg.com/vi/UJtr-trE8ks/mqdefault.jpg",
+   "summary": "How much did seven daily NFT Liquidity Boosts add to one collection? From Sunday 27 December 2026 to Saturday 2 January 2027, seven Liquidity Boosts put a total of 4.5 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon), recorded as $4.84 in the ANON Proof of Work log.\n27 December and 28 December: 1 FUSD each ($1.07 each). 29, 30 and 31 December, and 1 and 2 January: 0.5 FUSD each ($0.54 each).\nDay 146 of 365: on Saturday 2 January 2027, today's 0.5 FUSD Liquidity Boost showed \"Liquidity donated successfully!\". The collection's displayed Liquidity changed from $7,445.45 USD before the boost to $7,445.99 USD afterwards. Wallet approval, signing and Face ID screens are excluded for…",
+   "description": "How much did seven daily NFT Liquidity Boosts add to one collection? From Sunday 27 December 2026 to Saturday 2 January 2027, seven Liquidity Boosts put a total of 4.5 FUSD into ANON Revenue Share NFTs on Liquid NFTs (Polygon), recorded as $4.84 in the ANON Proof of Work log.\n\n27 December and 28 December: 1 FUSD each ($1.07 each). 29, 30 and 31 December, and 1 and 2 January: 0.5 FUSD each ($0.54 each).\n\nDay 146 of 365: on Saturday 2 January 2027, today's 0.5 FUSD Liquidity Boost showed \"Liquidity donated successfully!\". The collection's displayed Liquidity changed from $7,445.45 USD before the boost to $7,445.99 USD afterwards. The floor price was $250.79 USD. Wallet approval, signing and Face ID screens are excluded for privacy.\n\nPolygon confirmed today's transaction at 06:25 UK time (GMT) in block 100,110,380. Today's boost added $0.54, bringing the ANON Proof of Work running total to $5,371.94 across 146 consecutive days, at the time of writing. Liquidity is the backing held by the collection and is separate from the NFT floor price or resale price. The Proof of Work figure records daily contributions.\n\nCheck today's transaction on-chain:\nhttps://polygonscan.com/tx/0x260d248ec3863f827550c83d8976ff676aa6d645d92f3ce9eb26d2daf27c5ef9\n\nCheck the backing, then mint: https://anonnfts.com/collection-explorer\nNFT Liquidity for Beginners in 3 Steps: https://youtu.be/vHfcRm8dk5g\n\nWhich figure do you check first on an NFT collection page?\n\nEvery daily boost, dated and logged: https://anonnfts.com/proof-of-work\nHow to check NFT backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nPlay free browser games in the ANON Arcade: https://anonnfts.com/arcade\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nContact: anonnfts@outlook.com\nNot financial advice.\n\nMint an ANON Revenue Share NFT on Liquid (direct link, not a referral): https://liquidnfts.finance/polygon/collection/0xF220a2b73d9549BaEE2655Cf5707cCCC35212144/mint",
+   "locked": true
+  },
   {
    "id": "dNeWOE9y6-s",
    "title": "NFT Art Spotlight: Which Collection Started Our 2027?",
@@ -3179,5 +3196,5 @@
    "description": "Milestone: Day 90 of 365 daily liquidity boosts. Today we donated 2 FUSD to ANON Revenue Share NFTs on Liquid NFTs (Polygon). Liquidity on the page went from $7,381.96 to $7,384.11, at the time of writing.\n\nBeen following since Day 1? Tell us below.\n\nEvery boost, dated and logged: https://anonnfts.com/proof-of-work\nCheck the backing on-chain: https://anonnfts.com/check-backing-on-chain-1\nJoin the ANON NFTs Telegram: https://t.me/+1HQa39STOkhjNTJk\nNot financial advice.\n\nMint an Anon Ape on Liquid: https://liquidnfts.finance/besc/collection/0xc75BE8C4b4F5C61C499d83A1aDfc800Cc040cB95/mint"
   }
  ],
- "updated": "2027-01-01T09:34:11Z"
+ "updated": "2027-01-02T09:33:47Z"
 }
